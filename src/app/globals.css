@@ -5,16 +5,17 @@
 :root {
   --bg-primary: #f5f7fa;
   --bg-surface: #ffffff;
-  --bg-elevated: #edf1f7;
+  --bg-elevated: #edf2f7;
   --text-primary: #101b2d;
-  --text-secondary: #2d3a4e;
-  --text-muted: #5e6a7c;
-  --border-subtle: #dbe2ec;
-  --border-strong: #c2ccd9;
+  --text-secondary: #334155;
+  --text-muted: #64748b;
+  --border-subtle: #e2e8f0;
+  --border-strong: #cbd5e1;
   --accent: #3898ec;
   --accent-hover: #217fd3;
   --accent-soft: rgba(56, 152, 236, 0.1);
-  --grid-line: rgba(16, 27, 45, 0.045);
+  --grid-line: rgba(16, 27, 45, 0.04);
+  --card-shadow: 0 12px 32px -16px rgba(16, 27, 45, 0.12);
 }
 
 .dark {
@@ -29,7 +30,8 @@
   --accent: #3898ec;
   --accent-hover: #58abef;
   --accent-soft: rgba(56, 152, 236, 0.14);
-  --grid-line: rgba(56, 152, 236, 0.06);
+  --grid-line: rgba(56, 152, 236, 0.055);
+  --card-shadow: 0 14px 36px -16px rgba(0, 0, 0, 0.45);
 }
 
 @theme inline {
@@ -44,7 +46,7 @@
   --color-accent: var(--accent);
   --color-accent-hover: var(--accent-hover);
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
-  --font-heading: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
 }
 
@@ -70,7 +72,7 @@ body {
   background-color: var(--bg-primary);
   color: var(--text-primary);
   font-family: var(--font-sans);
-  line-height: 1.6;
+  line-height: 1.65;
   text-rendering: optimizeLegibility;
 }
 
@@ -79,7 +81,11 @@ h2,
 h3,
 h4 {
   font-family: var(--font-heading);
-  letter-spacing: -0.02em;
+  letter-spacing: -0.025em;
+}
+
+.card-elevated {
+  box-shadow: var(--card-shadow);
 }
 
 .bg-blueprint-grid {

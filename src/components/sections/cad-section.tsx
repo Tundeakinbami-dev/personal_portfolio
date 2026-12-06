@@ -59,7 +59,7 @@ export function CadSection() {
         </div>
 
         {/* Digital Engineering Drawing Board Container */}
-        <div className="bg-blueprint-grid mt-10 rounded-xl border border-border-strong bg-surface p-5 shadow-sm sm:p-8">
+        <div className="bg-blueprint-grid card-elevated mt-10 rounded-2xl border border-border-strong bg-surface p-5 sm:p-8">
           {/* Title Block Header */}
           <div className="flex flex-col justify-between gap-4 border-b border-border-subtle pb-5 sm:flex-row sm:items-center">
             <div className="flex items-center gap-3">
@@ -112,19 +112,19 @@ export function CadSection() {
               {cadCategories.map((category) => {
                 const active = selectedCategory === category;
                 return (
-                  <button
-                    key={category}
-                    type="button"
-                    role="tab"
-                    aria-selected={active}
-                    onClick={() => setSelectedCategory(category)}
-                    className={cn(
-                      "rounded-md border px-3 py-1.5 text-xs font-medium transition-colors",
-                      active
-                        ? "border-accent bg-accent text-white"
-                        : "border-border-subtle bg-background text-secondary hover:border-border-strong hover:text-foreground"
-                    )}
-                  >
+                <button
+                  key={category}
+                  type="button"
+                  role="tab"
+                  aria-selected={active}
+                  onClick={() => setSelectedCategory(category)}
+                  className={cn(
+                    "rounded-full border px-3.5 py-1.5 text-xs font-medium transition-colors",
+                    active
+                      ? "border-accent bg-accent text-white"
+                      : "border-border-subtle bg-background text-secondary hover:border-border-strong hover:text-foreground"
+                  )}
+                >
                     {category}
                   </button>
                 );

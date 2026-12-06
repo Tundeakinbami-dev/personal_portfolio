@@ -22,7 +22,7 @@ export function AboutSection() {
         {/* Narrative + 4 Dimensions */}
         <div className="mt-12 grid gap-10 lg:grid-cols-12">
           <FadeInView className="lg:col-span-5">
-            <div className="rounded-xl border border-border-subtle bg-surface p-6 sm:p-8">
+            <div className="card-elevated rounded-2xl border border-border-subtle bg-surface p-6 sm:p-8">
               <h3 className="font-heading text-lg font-bold text-foreground">
                 Professional Positioning
               </h3>
@@ -39,7 +39,7 @@ export function AboutSection() {
               const Icon = dimensionIcons[idx % dimensionIcons.length];
               return (
                 <FadeInView key={dimension.id} delay={idx * 0.05}>
-                  <article className="flex h-full flex-col rounded-xl border border-border-subtle bg-surface p-6 transition-colors hover:border-accent/60">
+                  <article className="card-elevated flex h-full flex-col rounded-2xl border border-border-subtle bg-surface p-6 transition-all hover:-translate-y-0.5 hover:border-accent/60">
                     <div className="flex items-center gap-3">
                       <span className="flex h-10 w-10 items-center justify-center rounded-lg border border-border-subtle bg-elevated text-accent">
                         <Icon className="h-5 w-5" aria-hidden="true" />
@@ -78,7 +78,7 @@ export function AboutSection() {
 
         {/* Professional Journey Timeline */}
         <FadeInView className="mt-14">
-          <div className="rounded-xl border border-border-subtle bg-surface p-6 sm:p-8">
+          <div className="card-elevated rounded-2xl border border-border-subtle bg-surface p-6 sm:p-8">
             <div className="flex items-center gap-2.5">
               <Milestone className="h-5 w-5 text-accent" aria-hidden="true" />
               <h3 className="font-heading text-lg font-bold text-foreground">

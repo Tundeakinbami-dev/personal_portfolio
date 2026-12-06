@@ -33,7 +33,7 @@ export function InsightsSection() {
         <div className="mt-10 grid gap-6 md:grid-cols-3">
           {featuredArticles.map((article, idx) => (
             <FadeInView key={article.slug} delay={idx * 0.05}>
-              <article className="flex h-full flex-col justify-between rounded-xl border border-border-subtle bg-surface p-6 transition-colors hover:border-accent/60">
+              <article className="card-elevated flex h-full flex-col justify-between rounded-2xl border border-border-subtle bg-surface p-6 transition-all hover:-translate-y-0.5 hover:border-accent/60">
                 <div>
                   <div className="flex items-center justify-between gap-2 font-mono text-[11px]">
                     <span className="text-accent">{article.category}</span>

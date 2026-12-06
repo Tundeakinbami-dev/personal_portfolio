@@ -40,7 +40,7 @@ export function ArchitectureSection() {
         />
 
         {/* Interactive Diagram Explorer */}
-        <div className="mt-10 rounded-xl border border-border-subtle bg-background p-5 sm:p-8">
+        <div className="card-elevated mt-10 rounded-2xl border border-border-subtle bg-background p-5 sm:p-8">
           <div className="flex flex-col justify-between gap-4 border-b border-border-subtle pb-5 sm:flex-row sm:items-center">
             <div>
               <span className="font-mono text-xs uppercase tracking-wider text-accent">
@@ -150,7 +150,7 @@ export function ArchitectureSection() {
           {engineeringPrinciples.map((principle) => (
             <article
               key={principle.id}
-              className="flex flex-col rounded-xl border border-border-subtle bg-background p-6"
+              className="card-elevated flex flex-col rounded-2xl border border-border-subtle bg-background p-6"
             >
               <div className="flex items-center gap-2 font-mono text-[11px] uppercase tracking-wider text-accent">
                 {principle.id.includes("security") ? (

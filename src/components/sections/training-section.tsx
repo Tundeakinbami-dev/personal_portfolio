@@ -20,7 +20,7 @@ export function TrainingSection() {
         <div className="mt-10 grid gap-6">
           {trainingEntries.map((entry, idx) => (
             <FadeInView key={entry.id} delay={idx * 0.05}>
-              <article className="rounded-xl border border-border-subtle bg-surface p-6 sm:p-7">
+              <article className="card-elevated rounded-2xl border border-border-subtle bg-surface p-6 sm:p-7">
                 <div className="flex flex-col justify-between gap-4 border-b border-border-subtle pb-4 sm:flex-row sm:items-start">
                   <div>
                     <div className="flex flex-wrap items-center gap-2">

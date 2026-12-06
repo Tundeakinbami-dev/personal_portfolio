@@ -4,7 +4,7 @@ A production-quality personal engineering portfolio for **Babatunde Abidemi Akin
 
 ## Architecture & Key Features
 
-- **Editorial Engineering Design System**: Light (`#F5F7FA` / `#FFFFFF`) and Dark (`#101B2D` / `#18212F`) themes with `#3898EC` electric blue accents, `Space Grotesk` headings, `Inter` body typography, and `JetBrains Mono` technical metadata.
+- **Editorial Engineering Design System**: Light (`#F5F7FA` / `#FFFFFF`) and Dark (`#101B2D` / `#18212F`) themes with `#3898EC` electric blue accents, `Manrope` headings, `Inter` body typography, and `JetBrains Mono` technical metadata.
 - **Structured Content Layer (`src/data/`)**: All profile details, skills, projects, experience, education, CAD drawing slots, architecture diagrams, and technical articles are cleanly separated from UI components for effortless updates.
 - **Dedicated Project Case Studies (`/projects/[slug]`)**: Full breakdowns for **FocusTellisense AI**, **Focus Telehealth AI**, **ProjiVue**, **AutoSettle AI**, and **Document Intelligence Platform**, clearly distinguishing implemented features from planned roadmap items, plus expandable entries for **FollowBridge AI** and **SafePoint**.
 - **Interactive Engineering & Architecture Section (`#architecture`)**: Clickable RAG pipeline (`Document Upload → ... → LLM → Response`) and Full-Stack request lifecycle diagrams.

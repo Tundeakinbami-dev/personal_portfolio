@@ -27,7 +27,7 @@ export function EducationSection() {
 
             {educationEntries.map((edu, idx) => (
               <FadeInView key={edu.id} delay={idx * 0.05}>
-                <article className="rounded-xl border border-border-subtle bg-background p-6">
+                <article className="card-elevated rounded-2xl border border-border-subtle bg-background p-6">
                   <div className="flex flex-wrap items-center justify-between gap-2">
                     <span className="font-mono text-xs font-semibold text-accent">
                       {edu.period}
@@ -59,7 +59,7 @@ export function EducationSection() {
             <div className="space-y-4">
               {certificationEntries.map((cert, idx) => (
                 <FadeInView key={cert.id} delay={idx * 0.05}>
-                  <article className="flex flex-col justify-between gap-3 rounded-xl border border-border-subtle bg-background p-5 sm:flex-row sm:items-center">
+                  <article className="card-elevated flex flex-col justify-between gap-3 rounded-2xl border border-border-subtle bg-background p-5 sm:flex-row sm:items-center">
                     <div>
                       <h4 className="font-heading text-base font-bold text-foreground">
                         {cert.name}

@@ -31,7 +31,7 @@ export function ExperienceSection() {
                   aria-hidden="true"
                 />
 
-                <div className="rounded-xl border border-border-subtle bg-background p-6 transition-colors hover:border-border-strong">
+                <div className="card-elevated rounded-2xl border border-border-subtle bg-background p-6 transition-colors hover:border-accent/50">
                   <div className="flex flex-col justify-between gap-3 border-b border-border-subtle pb-4 sm:flex-row sm:items-start">
                     <div>
                       <div className="flex flex-wrap items-center gap-2">

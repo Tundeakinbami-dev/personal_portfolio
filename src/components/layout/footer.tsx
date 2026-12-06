@@ -17,7 +17,7 @@ export function Footer() {
         <div className="grid gap-10 md:grid-cols-12">
           <div className="md:col-span-5">
             <div className="flex items-center gap-2.5">
-              <span className="flex h-8 w-8 items-center justify-center rounded-md border border-border-strong bg-elevated font-mono text-xs font-semibold text-accent">
+              <span className="flex h-9 w-9 items-center justify-center rounded-full bg-accent font-heading text-xs font-extrabold text-white">
                 BA
               </span>
               <span className="font-heading text-base font-bold text-foreground">

@@ -99,7 +99,7 @@ export function ContactSection() {
         <div className="mt-10 grid gap-8 lg:grid-cols-12">
           {/* Direct Channels & Resume */}
           <div className="space-y-5 lg:col-span-5">
-            <div className="rounded-xl border border-border-subtle bg-background p-6">
+            <div className="card-elevated rounded-2xl border border-border-subtle bg-background p-6">
               <h3 className="font-heading text-lg font-bold text-foreground">
                 Direct Channels
               </h3>
@@ -216,7 +216,7 @@ export function ContactSection() {
             </div>
 
             {/* Resume Card */}
-            <div className="rounded-xl border border-border-subtle bg-background p-6">
+            <div className="card-elevated rounded-2xl border border-border-subtle bg-background p-6">
               <h3 className="font-heading text-lg font-bold text-foreground">
                 Curriculum Vitae / Resume
               </h3>
@@ -249,7 +249,7 @@ export function ContactSection() {
             <form
               onSubmit={handleSubmit(onSubmit)}
               noValidate
-              className="rounded-xl border border-border-subtle bg-background p-6 sm:p-8"
+              className="card-elevated rounded-2xl border border-border-subtle bg-background p-6 sm:p-8"
             >
               <h3 className="font-heading text-lg font-bold text-foreground">
                 Send a Message

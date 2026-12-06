@@ -71,9 +71,9 @@ export function ProjectsSection() {
                 aria-selected={active}
                 onClick={() => setActiveFilter(category)}
                 className={cn(
-                  "rounded-md border px-3.5 py-1.5 text-xs font-semibold transition-colors",
+                  "rounded-full border px-4 py-1.5 text-xs font-semibold transition-colors",
                   active
-                    ? "border-accent bg-accent text-white"
+                    ? "border-accent bg-accent text-white shadow-2xs"
                     : "border-border-subtle bg-surface text-secondary hover:border-border-strong hover:text-foreground"
                 )}
               >
@@ -88,7 +88,7 @@ export function ProjectsSection() {
           {filteredProjects.map((project) => (
             <article
               key={project.slug}
-              className="flex flex-col justify-between rounded-xl border border-border-subtle bg-surface p-6 transition-colors hover:border-accent/60 sm:p-7"
+              className="card-elevated flex flex-col justify-between rounded-2xl border border-border-subtle bg-surface p-6 transition-all hover:-translate-y-0.5 hover:border-accent/60 sm:p-7"
             >
               <div>
                 {/* Meta Badges */}
@@ -222,7 +222,7 @@ export function ProjectsSection() {
         </div>
 
         {/* Expandable Additional Projects */}
-        <div className="mt-10 rounded-xl border border-border-subtle bg-surface">
+        <div className="card-elevated mt-10 overflow-hidden rounded-2xl border border-border-subtle bg-surface">
           <button
             type="button"
             onClick={() => setShowAdditional((prev) => !prev)}

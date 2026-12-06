@@ -43,6 +43,21 @@ const systemNodes = [
   },
 ];
 
+const heroFocusTiles = [
+  {
+    kicker: "Engineering",
+    label: "Full-Stack & APIs",
+  },
+  {
+    kicker: "Intelligence",
+    label: "LLMs, RAG & Agents",
+  },
+  {
+    kicker: "Built Domain",
+    label: "AutoCAD & PropTech",
+  },
+];
+
 export function HeroSection() {
   const [activeNode, setActiveNode] = React.useState<string>("ai");
 
@@ -52,21 +67,29 @@ export function HeroSection() {
   return (
     <section
       id="hero"
-      className="relative overflow-hidden border-b border-border-subtle bg-blueprint-grid"
+      className="relative overflow-hidden border-b border-border-subtle bg-surface"
     >
-      {/* Subtle architectural vignette */}
+      {/* Subtle Picto-inspired ambient radial glow + engineering grid */}
       <div
-        className="pointer-events-none absolute inset-0 bg-gradient-to-b from-background/60 via-background/80 to-background"
+        className="pointer-events-none absolute inset-0 bg-blueprint-grid opacity-60"
+        aria-hidden="true"
+      />
+      <div
+        className="pointer-events-none absolute -right-32 -top-24 h-[480px] w-[480px] rounded-full bg-[#3898EC]/10 blur-3xl dark:bg-[#3898EC]/15"
+        aria-hidden="true"
+      />
+      <div
+        className="pointer-events-none absolute -bottom-24 left-1/4 h-[340px] w-[340px] rounded-full bg-[#3898EC]/8 blur-3xl"
         aria-hidden="true"
       />
 
-      <div className="relative mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
+      <div className="relative mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
         <div className="grid items-center gap-12 lg:grid-cols-12">
-          {/* Left column: Identity & Core Positioning */}
+          {/* Left column: Editorial Introduction */}
           <div className="lg:col-span-7">
             {profileData.availability.enabled ? (
               <div
-                className="inline-flex items-center gap-2 rounded-full border border-border-strong bg-surface/90 px-3.5 py-1.5 text-xs font-medium text-secondary shadow-xs"
+                className="inline-flex items-center gap-2 rounded-full border border-border-subtle bg-background px-3.5 py-1.5 text-xs font-medium text-secondary shadow-2xs"
                 title={profileData.availability.detail}
               >
                 <span
@@ -78,27 +101,29 @@ export function HeroSection() {
             ) : null}
 
             <div className="mt-6">
-              <p className="font-heading text-lg font-semibold tracking-tight text-foreground sm:text-xl">
+              <p className="font-heading text-lg font-bold tracking-tight text-foreground sm:text-xl">
                 {profileData.name}
               </p>
-              <p className="mt-1 font-mono text-xs tracking-wide text-accent sm:text-[13px]">
+              <p className="mt-1 font-mono text-xs font-medium tracking-wide text-accent sm:text-[13px]">
                 {profileData.primaryTitle}
               </p>
             </div>
 
-            <h1 className="mt-5 font-heading text-3xl font-bold leading-[1.15] tracking-tight text-foreground sm:text-4xl lg:text-[2.85rem]">
-              {profileData.heroHeadline}
+            <h1 className="mt-4 font-heading text-3xl font-extrabold leading-[1.13] tracking-tight text-foreground sm:text-4xl lg:text-[3rem]">
+              I Build{" "}
+              <span className="text-accent">Intelligent Software</span>{" "}
+              Solutions That Turn Ideas Into Real-World Impact.
             </h1>
 
-            <p className="mt-5 max-w-2xl text-base leading-relaxed text-secondary sm:text-lg">
+            <p className="mt-5 max-w-2xl text-base leading-relaxed text-secondary sm:text-[1.08rem]">
               {profileData.heroDescription}
             </p>
 
-            {/* CTAs */}
+            {/* Primary & Secondary CTAs */}
             <div className="mt-8 flex flex-wrap items-center gap-3.5">
               <Link
                 href="/#projects"
-                className="inline-flex items-center gap-2 rounded-md bg-accent px-5 py-3 text-sm font-semibold text-white shadow-xs transition-colors hover:bg-accent-hover"
+                className="inline-flex items-center gap-2 rounded-lg bg-accent px-6 py-3 text-sm font-semibold text-white shadow-sm transition-all hover:-translate-y-0.5 hover:bg-accent-hover"
               >
                 <span>Explore My Projects</span>
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -107,7 +132,7 @@ export function HeroSection() {
               <a
                 href={profileData.resume.pdfPath}
                 download={profileData.resume.fileName}
-                className="inline-flex items-center gap-2 rounded-md border border-border-strong bg-surface px-5 py-3 text-sm font-semibold text-foreground transition-colors hover:border-accent hover:text-accent"
+                className="inline-flex items-center gap-2 rounded-lg border border-border-strong bg-background px-5 py-3 text-sm font-semibold text-foreground transition-colors hover:border-accent hover:text-accent"
               >
                 <Download className="h-4 w-4 text-accent" aria-hidden="true" />
                 <span>Download My Resume</span>
@@ -115,17 +140,34 @@ export function HeroSection() {
 
               <Link
                 href="/#contact"
-                className="inline-flex items-center gap-2 rounded-md border border-transparent px-4 py-3 text-sm font-semibold text-secondary transition-colors hover:bg-elevated hover:text-foreground"
+                className="inline-flex items-center gap-2 rounded-lg px-4 py-3 text-sm font-semibold text-secondary transition-colors hover:bg-elevated hover:text-foreground"
               >
                 <MessageSquare className="h-4 w-4 text-accent" aria-hidden="true" />
                 <span>Let&apos;s Connect</span>
               </Link>
             </div>
 
+            {/* Picto-inspired grounded 3-tile focus bar (authentic disciplines, zero fake stats) */}
+            <div className="mt-10 grid max-w-xl grid-cols-1 gap-3 sm:grid-cols-3">
+              {heroFocusTiles.map((tile) => (
+                <div
+                  key={tile.label}
+                  className="rounded-xl border border-border-subtle bg-background/90 px-4 py-3.5"
+                >
+                  <p className="font-mono text-[10px] font-semibold uppercase tracking-wider text-accent">
+                    {tile.kicker}
+                  </p>
+                  <p className="mt-1 font-heading text-sm font-bold text-foreground">
+                    {tile.label}
+                  </p>
+                </div>
+              ))}
+            </div>
+
             <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-muted">
               <Link
                 href="/resume"
-                className="inline-flex items-center gap-1.5 hover:text-accent"
+                className="inline-flex items-center gap-1.5 font-medium hover:text-accent"
               >
                 <FileText className="h-3.5 w-3.5" aria-hidden="true" />
                 <span>View interactive ATS resume</span>
@@ -135,53 +177,49 @@ export function HeroSection() {
             </div>
           </div>
 
-          {/* Right column: Profile Frame + Interactive Systems Blueprint */}
+          {/* Right column: Studio Portrait Frame & Interactive Systems Card */}
           <div className="lg:col-span-5">
-            <div className="rounded-xl border border-border-subtle bg-surface p-5 shadow-sm sm:p-6">
-              {/* Blueprint Header Bar */}
-              <div className="flex items-center justify-between border-b border-border-subtle pb-3">
+            <div className="card-elevated relative rounded-2xl border border-border-subtle bg-background p-6 sm:p-7">
+              <div className="flex items-center justify-between border-b border-border-subtle pb-3.5">
                 <span className="font-mono text-[11px] uppercase tracking-wider text-muted">
                   SYS.PROFILE // REV-{profileData.resume.lastUpdated}
                 </span>
-                <span className="font-mono text-[11px] text-accent">
-                  INTERDISCIPLINARY STACK
+                <span className="rounded-full bg-accent/10 px-2.5 py-0.5 font-mono text-[10px] font-semibold text-accent">
+                  INTERDISCIPLINARY
                 </span>
               </div>
 
-              {/* Profile Image Area */}
-              <div className="mt-5 flex items-center gap-4">
-                <div className="relative h-24 w-24 shrink-0 overflow-hidden rounded-lg border border-border-strong bg-elevated">
-                  {profileData.avatar.imageSrc ? (
-                    <Image
-                      src={profileData.avatar.imageSrc}
-                      alt={profileData.avatar.alt}
-                      fill
-                      sizes="96px"
-                      className="object-cover"
-                      priority
-                    />
-                  ) : (
-                    <div className="bg-blueprint-fine flex h-full w-full flex-col items-center justify-center">
-                      <span className="font-heading text-2xl font-bold tracking-tight text-foreground">
-                        {profileData.avatar.initials}
-                      </span>
-                      <span className="mt-0.5 font-mono text-[9px] uppercase tracking-widest text-accent">
-                        ENG · CAD
-                      </span>
-                    </div>
-                  )}
-                  {/* Architectural corner ticks */}
+              {/* Refined Portrait Area with subtle circular halo inspired by reference */}
+              <div className="mt-5 flex flex-col items-center rounded-xl border border-border-subtle bg-surface p-5 text-center sm:flex-row sm:items-center sm:text-left">
+                <div className="relative flex h-28 w-28 shrink-0 items-center justify-center">
                   <span
-                    className="pointer-events-none absolute left-1 top-1 h-2 w-2 border-l border-t border-accent/60"
+                    className="absolute inset-0 rounded-full bg-accent/15"
                     aria-hidden="true"
                   />
-                  <span
-                    className="pointer-events-none absolute bottom-1 right-1 h-2 w-2 border-b border-r border-accent/60"
-                    aria-hidden="true"
-                  />
+                  <div className="relative h-24 w-24 overflow-hidden rounded-full border-2 border-accent/60 bg-elevated">
+                    {profileData.avatar.imageSrc ? (
+                      <Image
+                        src={profileData.avatar.imageSrc}
+                        alt={profileData.avatar.alt}
+                        fill
+                        sizes="96px"
+                        className="object-cover"
+                        priority
+                      />
+                    ) : (
+                      <div className="bg-blueprint-fine flex h-full w-full flex-col items-center justify-center">
+                        <span className="font-heading text-2xl font-extrabold tracking-tight text-foreground">
+                          {profileData.avatar.initials}
+                        </span>
+                        <span className="mt-0.5 font-mono text-[9px] font-semibold uppercase tracking-widest text-accent">
+                          ENG · CAD
+                        </span>
+                      </div>
+                    )}
+                  </div>
                 </div>
 
-                <div className="min-w-0">
+                <div className="mt-4 min-w-0 sm:ml-5 sm:mt-0">
                   <p className="font-heading text-base font-bold text-foreground">
                     {profileData.shortName}
                   </p>
@@ -191,14 +229,14 @@ export function HeroSection() {
                 </div>
               </div>
 
-              {/* Interactive Connected Disciplines Diagram */}
-              <div className="mt-6">
+              {/* Interactive Connected Disciplines Selector */}
+              <div className="mt-5">
                 <div className="flex items-center justify-between">
-                  <span className="font-mono text-[11px] font-medium uppercase tracking-wider text-muted">
+                  <span className="font-mono text-[11px] font-semibold uppercase tracking-wider text-muted">
                     Connected System Capabilities
                   </span>
-                  <span className="font-mono text-[10px] text-muted">
-                    Select node
+                  <span className="font-mono text-[10px] text-accent">
+                    Interactive
                   </span>
                 </div>
 
@@ -212,10 +250,10 @@ export function HeroSection() {
                         type="button"
                         onClick={() => setActiveNode(node.id)}
                         className={cn(
-                          "flex flex-col items-start rounded-lg border p-3 text-left transition-colors",
+                          "flex flex-col items-start rounded-xl border p-3.5 text-left transition-all",
                           isSelected
-                            ? "border-accent bg-accent/10"
-                            : "border-border-subtle bg-elevated/50 hover:border-border-strong"
+                            ? "border-accent bg-accent/10 shadow-2xs"
+                            : "border-border-subtle bg-surface hover:border-border-strong"
                         )}
                       >
                         <Icon
@@ -225,7 +263,7 @@ export function HeroSection() {
                           )}
                           aria-hidden="true"
                         />
-                        <span className="mt-2 font-heading text-xs font-semibold text-foreground">
+                        <span className="mt-2 font-heading text-xs font-bold text-foreground">
                           {node.label}
                         </span>
                       </button>
@@ -233,7 +271,7 @@ export function HeroSection() {
                   })}
                 </div>
 
-                <div className="mt-3 rounded-lg border border-border-subtle bg-elevated/60 p-3.5">
+                <div className="mt-3 rounded-xl border border-border-subtle bg-surface p-3.5">
                   <p className="font-mono text-[11px] font-semibold text-accent">
                     {currentNode.label}
                   </p>
