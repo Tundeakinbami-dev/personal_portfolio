@@ -47,7 +47,7 @@ export const insightArticles: InsightArticle[] = [
       {
         heading: "Separating Indexing From Query Execution",
         paragraphs: [
-          "In my Document Intelligence Platform exploration, separating ingestion from query serving keeps latency predictable and makes each stage independently inspectable.",
+          "In RAG system explorations, separating ingestion from query serving keeps latency predictable and makes each stage independently inspectable.",
         ],
         bullets: [
           "Ingestion: Validate file types, extract text, normalize encoding, and attach source metadata (document ID, page, section).",

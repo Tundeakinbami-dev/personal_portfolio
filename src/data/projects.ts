@@ -10,8 +10,7 @@ export type ProjectCategoryFilter =
   | "Desktop & Systems"
   | "HealthTech & Mobile"
   | "PropTech & Construction"
-  | "Workflow Automation"
-  | "RAG & Document AI";
+  | "Workflow Automation";
 
 export interface ProjectLink {
   label: string;
@@ -47,7 +46,7 @@ export interface ProjectItem {
   implementationDecisions: string[];
   privacyAndSafetyNotes?: string[];
   screenshotNote: string;
-  mockupVariant: "focustellisense" | "telehealth" | "projivue" | "autosettle" | "rag";
+  mockupVariant: "focustellisense" | "telehealth" | "projivue" | "autosettle";
   github: ProjectLink;
   liveDemo: ProjectLink;
   lessonsLearned: string[];
@@ -74,7 +73,6 @@ export const projectFilterCategories: ProjectCategoryFilter[] = [
   "HealthTech & Mobile",
   "PropTech & Construction",
   "Workflow Automation",
-  "RAG & Document AI",
 ];
 
 export const featuredProjects: ProjectItem[] = [
@@ -164,10 +162,8 @@ export const featuredProjects: ProjectItem[] = [
     mockupVariant: "focustellisense",
     github: {
       label: "GitHub Repository",
-      url: null,
-      isPlaceholder: true,
-      placeholderNote:
-        "Repository link placeholder — configure in src/data/projects.ts when public.",
+      url: "https://github.com/Tundeakinbami-dev/FocusTellisense-AI.git",
+      isPlaceholder: false,
     },
     liveDemo: {
       label: "Desktop Release",
@@ -270,10 +266,8 @@ export const featuredProjects: ProjectItem[] = [
     mockupVariant: "telehealth",
     github: {
       label: "GitHub Repository",
-      url: null,
-      isPlaceholder: true,
-      placeholderNote:
-        "Repository link placeholder — configure in src/data/projects.ts when published.",
+      url: "https://github.com/Tundeakinbami-dev/Focus-TeleHealthAI.git",
+      isPlaceholder: false,
     },
     liveDemo: {
       label: "Concept Preview",
@@ -370,10 +364,8 @@ export const featuredProjects: ProjectItem[] = [
     mockupVariant: "projivue",
     github: {
       label: "GitHub Repository",
-      url: null,
-      isPlaceholder: true,
-      placeholderNote:
-        "Repository link placeholder — configure in src/data/projects.ts.",
+      url: "https://github.com/Tundeakinbami-dev/Projivue.git",
+      isPlaceholder: false,
     },
     liveDemo: {
       label: "Live Platform",
@@ -467,10 +459,8 @@ export const featuredProjects: ProjectItem[] = [
     mockupVariant: "autosettle",
     github: {
       label: "GitHub Repository",
-      url: null,
-      isPlaceholder: true,
-      placeholderNote:
-        "Repository link placeholder — configure in src/data/projects.ts when published.",
+      url: "https://github.com/Tundeakinbami-dev/AutoSettle-AI.git",
+      isPlaceholder: false,
     },
     liveDemo: {
       label: "Concept Preview",
@@ -485,105 +475,6 @@ export const featuredProjects: ProjectItem[] = [
     futureImprovements: [
       "Build a sandbox demo with synthetic test ledgers and explainable discrepancy reports",
       "Publish technical specification and open prototype modules",
-    ],
-    featured: true,
-  },
-  {
-    slug: "document-intelligence-platform",
-    name: "Document Intelligence Platform",
-    category: "Applied AI | Document Processing | LLMs | RAG",
-    filterGroups: ["Applied AI", "RAG & Document AI"],
-    classification: "Learning & R&D Project",
-    status: "Active Learning & Engineering Build (Core RAG Pipeline Implemented; Advanced Eval Planned)",
-    shortDescription:
-      "An applied AI document intelligence application exploring end-to-end document ingestion, text extraction, chunking, embeddings, vector retrieval, and grounded LLM question answering.",
-    problemStatement:
-      "Teams working with technical manuals, project reports, and operational documents struggle to locate specific facts quickly, while naive LLM prompting suffers from context limits and unsupported hallucinations.",
-    targetUsers: [
-      "Engineers, analysts, and researchers querying dense technical or operational documents",
-      "Product teams prototyping grounded retrieval-augmented question answering workflows",
-    ],
-    proposedSolution:
-      "A structured Retrieval-Augmented Generation (RAG) pipeline that ingests user documents, extracts and cleans text, chunks passages with metadata, generates vector embeddings, retrieves top-k relevant context, and synthesizes grounded answers via an LLM.",
-    role: "Applied AI Engineer (Learning & R&D) — designing and testing every stage of the ingestion, retrieval, and context assembly pipeline.",
-    technicalArchitectureSummary:
-      "Modular Python/FastAPI-oriented RAG architecture cleanly separating offline/async document indexing (extraction -> cleaning -> chunking -> embedding -> vector store) from online query execution (query embedding -> similarity search -> context construction -> LLM synthesis).",
-    architectureFlow: [
-      {
-        layer: "1. Ingestion & Extraction",
-        component: "Document Parser",
-        responsibility:
-          "Accepts uploaded files, extracts raw text, normalizes whitespace, and preserves source metadata.",
-      },
-      {
-        layer: "2. Chunking & Embeddings",
-        component: "Splitter + Embedding Model",
-        responsibility:
-          "Segments text into overlapping semantic chunks and computes dense vector representations.",
-      },
-      {
-        layer: "3. Vector Retrieval",
-        component: "Vector Index",
-        responsibility:
-          "Executes similarity search to fetch the highest-relevance passages for a user query.",
-      },
-      {
-        layer: "4. Grounded Generation",
-        component: "Context Builder + LLM",
-        responsibility:
-          "Assembles bounded prompt context with source citations to answer questions faithfully.",
-      },
-    ],
-    techStack: [
-      "Python",
-      "FastAPI",
-      "Large Language Models (LLMs)",
-      "Embeddings & Vector Retrieval",
-      "Document Text Extraction",
-      "RAG Pipeline Design",
-    ],
-    implementedFeatures: [
-      "Document upload and text extraction pipeline",
-      "Text cleaning and configurable chunking workflow",
-      "Embedding generation and vector similarity retrieval",
-      "Context assembly and LLM-based contextual question answering",
-    ],
-    plannedFeatures: [
-      "Hybrid keyword + semantic reranking for technical terminology accuracy",
-      "Automated retrieval evaluation metrics (precision@k and faithfulness checks)",
-      "Multi-document citation highlighting in the user interface",
-    ],
-    engineeringChallenges: [
-      "Tuning chunk sizes and overlap so technical tables or multi-sentence definitions are not split awkwardly",
-      "Preventing prompt bloat and keeping retrieved context focused within token budgets",
-    ],
-    implementationDecisions: [
-      "Kept extraction, chunking, retrieval, and LLM invocation as decoupled stages so individual models or stores can be swapped cleanly.",
-      "Prioritized transparent source passage attribution in responses.",
-    ],
-    screenshotNote:
-      "RAG pipeline visual case study rendered below; configure repository URL in src/data/projects.ts.",
-    mockupVariant: "rag",
-    github: {
-      label: "GitHub Repository",
-      url: null,
-      isPlaceholder: true,
-      placeholderNote:
-        "Repository link placeholder — configure in src/data/projects.ts.",
-    },
-    liveDemo: {
-      label: "Interactive Demo",
-      url: null,
-      isPlaceholder: true,
-      placeholderNote:
-        "R&D project — local execution environment; live URL pending.",
-    },
-    lessonsLearned: [
-      "Retrieval quality depends far more on clean text extraction and thoughtful chunking than on prompt wording alone.",
-    ],
-    futureImprovements: [
-      "Support OCR fallback for scanned engineering specifications and site reports",
-      "Add structured evaluation test suite across sample technical PDFs",
     ],
     featured: true,
   },

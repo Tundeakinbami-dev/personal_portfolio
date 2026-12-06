@@ -6,7 +6,7 @@ import { profileData } from "@/data/profile";
 
 export const metadata: Metadata = {
   title: "Projects & Case Studies",
-  description: `Engineering case studies by ${profileData.name}: FocusTellisense AI, Focus Telehealth AI, ProjiVue, AutoSettle AI, Document Intelligence Platform, FollowBridge AI, and SafePoint.`,
+  description: `Engineering case studies by ${profileData.name}: FocusTellisense AI, Focus Telehealth AI, ProjiVue, AutoSettle AI, FollowBridge AI, and SafePoint.`,
   alternates: {
     canonical: "/projects",
   },
@@ -30,7 +30,7 @@ export default function ProjectsPage() {
           <p className="mt-2 max-w-2xl text-sm leading-relaxed text-secondary">
             In-depth architecture breakdowns across Applied AI, Desktop
             Software, HealthTech concepts, PropTech construction assurance, and
-            RAG document intelligence.
+            intelligent workflow automation.
           </p>
         </div>
       </div>

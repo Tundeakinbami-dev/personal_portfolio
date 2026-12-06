@@ -1,8 +1,8 @@
 import * as React from "react";
-import { ShieldCheck, Timer, Activity, Lock, Building2, FileSearch } from "lucide-react";
+import { ShieldCheck, Timer, Activity, Lock, Building2 } from "lucide-react";
 
 interface ProjectMockupProps {
-  variant: "focustellisense" | "telehealth" | "projivue" | "autosettle" | "rag";
+  variant: "focustellisense" | "telehealth" | "projivue" | "autosettle";
   compact?: boolean;
 }
 
@@ -134,77 +134,40 @@ export function ProjectMockup({ variant, compact = false }: ProjectMockupProps) 
     );
   }
 
-  if (variant === "autosettle") {
-    return (
-      <div className="rounded-lg border border-border-subtle bg-elevated/60 p-4 font-mono text-xs">
-        <div className="flex items-center justify-between border-b border-border-subtle pb-2">
-          <span className="text-[11px] font-semibold text-foreground">
-            AutoSettle AI // Workflow Concept
-          </span>
-          <span className="rounded bg-accent/15 px-1.5 py-0.5 text-[10px] text-accent">
-            Concept Architecture
-          </span>
-        </div>
-        <div className="mt-3 space-y-2">
-          <div className="flex items-center justify-between rounded border border-border-subtle bg-surface px-3 py-2">
-            <span className="text-[11px] font-semibold text-foreground">
-              1. Deterministic Validation Rules
-            </span>
-            <span className="text-[10px] text-accent">Core Gate</span>
-          </div>
-          <div className="flex items-center justify-between rounded border border-border-subtle bg-surface px-3 py-2">
-            <span className="text-[11px] font-semibold text-foreground">
-              2. AI-Assisted Matching &amp; Flags
-            </span>
-            <span className="text-[10px] text-muted">Proposed</span>
-          </div>
-          <div className="flex items-center justify-between rounded border border-border-subtle bg-surface px-3 py-2">
-            <span className="text-[11px] font-semibold text-foreground">
-              3. Auditable Review &amp; Settlement Log
-            </span>
-            <span className="text-[10px] text-muted">Human Gate</span>
-          </div>
-        </div>
-      </div>
-    );
-  }
-
   return (
     <div className="rounded-lg border border-border-subtle bg-elevated/60 p-4 font-mono text-xs">
       <div className="flex items-center justify-between border-b border-border-subtle pb-2">
         <span className="text-[11px] font-semibold text-foreground">
-          Document Intelligence // RAG
+          AutoSettle AI // Workflow Concept
         </span>
         <span className="rounded bg-accent/15 px-1.5 py-0.5 text-[10px] text-accent">
-          R&amp;D Pipeline
+          Concept Architecture
         </span>
       </div>
-      <div className="mt-3 flex flex-wrap items-center gap-1.5 text-[10px]">
-        {[
-          "Ingest",
-          "Extract",
-          "Chunk",
-          "Embed",
-          "Vector Search",
-          "Grounded LLM",
-        ].map((step, i, arr) => (
-          <React.Fragment key={step}>
-            <span className="rounded border border-border-subtle bg-surface px-2 py-1 text-foreground">
-              {step}
-            </span>
-            {i < arr.length - 1 ? (
-              <span className="text-accent" aria-hidden="true">
-                -&gt;
-              </span>
-            ) : null}
-          </React.Fragment>
-        ))}
+      <div className="mt-3 space-y-2">
+        <div className="flex items-center justify-between rounded border border-border-subtle bg-surface px-3 py-2">
+          <span className="text-[11px] font-semibold text-foreground">
+            1. Deterministic Validation Rules
+          </span>
+          <span className="text-[10px] text-accent">Core Gate</span>
+        </div>
+        <div className="flex items-center justify-between rounded border border-border-subtle bg-surface px-3 py-2">
+          <span className="text-[11px] font-semibold text-foreground">
+            2. AI-Assisted Matching &amp; Flags
+          </span>
+          <span className="text-[10px] text-muted">Proposed</span>
+        </div>
+        <div className="flex items-center justify-between rounded border border-border-subtle bg-surface px-3 py-2">
+          <span className="text-[11px] font-semibold text-foreground">
+            3. Auditable Review &amp; Settlement Log
+          </span>
+          <span className="text-[10px] text-muted">Human Gate</span>
+        </div>
       </div>
       {!compact ? (
-        <div className="mt-2.5 flex items-center gap-1.5 font-sans text-[11px] text-secondary">
-          <FileSearch className="h-3.5 w-3.5 shrink-0 text-accent" aria-hidden="true" />
-          <span>Context assembly with traceable passage retrieval</span>
-        </div>
+        <p className="mt-2.5 font-sans text-[11px] text-secondary">
+          Rule-gated settlement state machine with human-in-the-loop auditability
+        </p>
       ) : null}
     </div>
   );

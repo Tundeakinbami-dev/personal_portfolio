@@ -15,7 +15,7 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
 endobj
 6 0 obj
-<< /Length 4406 >>
+<< /Length 4273 >>
 stream
 BT
 /F2 16 Tf
@@ -114,17 +114,14 @@ BT
 /F1 8.8 Tf
 1 0 0 1 48 343.20000000000005 Tm
 (- AutoSettle AI: Workflow automation & settlement concept with deterministic rule gates and audit logs.) Tj
-/F1 8.8 Tf
-1 0 0 1 48 332.40000000000003 Tm
-(- Document Intelligence Platform: End-to-end RAG Q&A learning build \(ingestion, chunking, embeddings, LLM\).) Tj
 /F2 10.5 Tf
-1 0 0 1 48 314.6 Tm
+1 0 0 1 48 325.40000000000003 Tm
 (EDUCATION & CERTIFICATIONS) Tj
 /F1 8.8 Tf
-1 0 0 1 48 300.1 Tm
+1 0 0 1 48 310.90000000000003 Tm
 (- B.Sc. Environmental Science - National Open University of Nigeria \(NOUN\), 2020) Tj
 /F1 8.8 Tf
-1 0 0 1 48 289.3 Tm
+1 0 0 1 48 300.1 Tm
 (- Certifications: Introduction to Python | Google AI Essentials | Foundations: Data, Data, Everywhere) Tj
 ET
 endstream
@@ -141,5 +138,5 @@ xref
 trailer
 << /Size 7 /Root 1 0 R >>
 startxref
-4854
+4721
 %%EOF
