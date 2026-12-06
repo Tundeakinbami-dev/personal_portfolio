@@ -71,15 +71,15 @@ export function HeroSection() {
     >
       {/* Subtle Picto-inspired ambient radial glow + engineering grid */}
       <div
-        className="pointer-events-none absolute inset-0 bg-blueprint-grid opacity-60"
+        className="pointer-events-none absolute inset-0 bg-blueprint-grid opacity-45"
         aria-hidden="true"
       />
       <div
-        className="pointer-events-none absolute -right-32 -top-24 h-[480px] w-[480px] rounded-full bg-[#3898EC]/10 blur-3xl dark:bg-[#3898EC]/15"
+        className="pointer-events-none absolute -right-28 -top-24 h-[500px] w-[500px] rounded-full bg-[#DA4DF1]/12 blur-3xl dark:bg-[#A53DFF]/16"
         aria-hidden="true"
       />
       <div
-        className="pointer-events-none absolute -bottom-24 left-1/4 h-[340px] w-[340px] rounded-full bg-[#3898EC]/8 blur-3xl"
+        className="pointer-events-none absolute -bottom-24 left-12 h-[360px] w-[360px] rounded-full bg-[#C4F5E9]/40 blur-3xl dark:bg-[#A53DFF]/10"
         aria-hidden="true"
       />
 
@@ -152,7 +152,7 @@ export function HeroSection() {
               {heroFocusTiles.map((tile) => (
                 <div
                   key={tile.label}
-                  className="rounded-xl border border-border-subtle bg-background/90 px-4 py-3.5"
+                  className="rounded-xl border border-[#E7D6FF] bg-elevated px-4 py-3.5 dark:border-border-subtle"
                 >
                   <p className="font-mono text-[10px] font-semibold uppercase tracking-wider text-accent">
                     {tile.kicker}

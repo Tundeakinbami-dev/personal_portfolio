@@ -18,10 +18,10 @@ export default function Image() {
           display: "flex",
           flexDirection: "column",
           justifyContent: "space-between",
-          backgroundColor: "#101B2D",
-          color: "#F5F7FA",
+          backgroundColor: "#132238",
+          color: "#F8FAFC",
           padding: "64px",
-          border: "1px solid #253348",
+          border: "1px solid #243754",
         }}
       >
         <div
@@ -43,12 +43,12 @@ export default function Image() {
                 width: "48px",
                 height: "48px",
                 borderRadius: "8px",
-                backgroundColor: "#18212F",
-                border: "1px solid #3898EC",
+                backgroundColor: "#1B2D47",
+                border: "1px solid #B05BFF",
                 display: "flex",
                 alignItems: "center",
                 justifyContent: "center",
-                color: "#3898EC",
+                color: "#C27DFF",
                 fontSize: "20px",
                 fontWeight: 700,
               }}
@@ -58,7 +58,7 @@ export default function Image() {
             <div
               style={{
                 fontSize: "20px",
-                color: "#8B95A5",
+                color: "#94A3B8",
                 letterSpacing: "0.06em",
               }}
             >
@@ -68,7 +68,7 @@ export default function Image() {
           <div
             style={{
               fontSize: "18px",
-              color: "#3898EC",
+              color: "#C27DFF",
             }}
           >
             Full-Stack · Applied AI · AutoCAD
@@ -108,14 +108,14 @@ export default function Image() {
           style={{
             display: "flex",
             justifyContent: "space-between",
-            borderTop: "1px solid #253348",
+            borderTop: "1px solid #243754",
             paddingTop: "24px",
             fontSize: "18px",
-            color: "#8B95A5",
+            color: "#94A3B8",
           }}
         >
           <span>Software Architecture · RAG &amp; LLMs · PropTech · Data</span>
-          <span style={{ color: "#3898EC" }}>{profileData.contact.email}</span>
+          <span style={{ color: "#C27DFF" }}>{profileData.contact.email}</span>
         </div>
       </div>
     ),

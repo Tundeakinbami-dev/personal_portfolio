@@ -3,35 +3,35 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 :root {
-  --bg-primary: #f5f7fa;
+  --bg-primary: #f4f5f7;
   --bg-surface: #ffffff;
-  --bg-elevated: #edf2f7;
-  --text-primary: #101b2d;
-  --text-secondary: #334155;
-  --text-muted: #64748b;
-  --border-subtle: #e2e8f0;
-  --border-strong: #cbd5e1;
-  --accent: #3898ec;
-  --accent-hover: #217fd3;
-  --accent-soft: rgba(56, 152, 236, 0.1);
-  --grid-line: rgba(16, 27, 45, 0.04);
-  --card-shadow: 0 12px 32px -16px rgba(16, 27, 45, 0.12);
+  --bg-elevated: #f6f0ff;
+  --text-primary: #132238;
+  --text-secondary: #556070;
+  --text-muted: #697484;
+  --border-subtle: #e6e8eb;
+  --border-strong: #d5d9e0;
+  --accent: #a53dff;
+  --accent-hover: #8e2be8;
+  --accent-soft: rgba(165, 61, 255, 0.12);
+  --grid-line: rgba(19, 34, 56, 0.035);
+  --card-shadow: 0 16px 40px -18px rgba(19, 34, 56, 0.12);
 }
 
 .dark {
-  --bg-primary: #101b2d;
-  --bg-surface: #18212f;
-  --bg-elevated: #1f2b3d;
-  --text-primary: #f5f7fa;
+  --bg-primary: #0e1624;
+  --bg-surface: #132238;
+  --bg-elevated: #1c2e4a;
+  --text-primary: #f8fafc;
   --text-secondary: #cbd5e1;
-  --text-muted: #8b95a5;
-  --border-subtle: #253348;
-  --border-strong: #33455f;
-  --accent: #3898ec;
-  --accent-hover: #58abef;
-  --accent-soft: rgba(56, 152, 236, 0.14);
-  --grid-line: rgba(56, 152, 236, 0.055);
-  --card-shadow: 0 14px 36px -16px rgba(0, 0, 0, 0.45);
+  --text-muted: #94a3b8;
+  --border-subtle: #243754;
+  --border-strong: #334a6e;
+  --accent: #b05bff;
+  --accent-hover: #c27dff;
+  --accent-soft: rgba(176, 91, 255, 0.16);
+  --grid-line: rgba(176, 91, 255, 0.06);
+  --card-shadow: 0 16px 40px -16px rgba(0, 0, 0, 0.45);
 }
 
 @theme inline {
@@ -45,8 +45,8 @@
   --color-border-strong: var(--border-strong);
   --color-accent: var(--accent);
   --color-accent-hover: var(--accent-hover);
-  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
-  --font-heading: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-work-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-work-sans), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
 }
 
@@ -81,7 +81,7 @@ h2,
 h3,
 h4 {
   font-family: var(--font-heading);
-  letter-spacing: -0.025em;
+  letter-spacing: -0.02em;
 }
 
 .card-elevated {
@@ -111,7 +111,7 @@ h4 {
 @media print {
   body {
     background: #ffffff !important;
-    color: #101b2d !important;
+    color: #132238 !important;
   }
   .no-print {
     display: none !important;
