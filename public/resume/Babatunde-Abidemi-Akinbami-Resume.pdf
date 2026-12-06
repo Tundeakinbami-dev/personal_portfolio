@@ -1,0 +1,145 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 4406 >>
+stream
+BT
+/F2 16 Tf
+1 0 0 1 48 762 Tm
+(BABATUNDE ABIDEMI AKINBAMI) Tj
+/F1 10 Tf
+1 0 0 1 48 740 Tm
+(Full-Stack Developer | Applied AI & Software Engineer | AutoCAD Technical Draughtsman) Tj
+/F1 9 Tf
+1 0 0 1 48 726 Tm
+(Email: akinbamiabidemi1@gmail.com  |  LinkedIn: linkedin.com/in/akinbamitunde  |  GitHub: github.com/Tundeakinbami-dev) Tj
+/F2 10.5 Tf
+1 0 0 1 48 706 Tm
+(PROFESSIONAL SUMMARY) Tj
+/F1 9 Tf
+1 0 0 1 48 691.5 Tm
+(Multidisciplinary software developer and applied AI builder combining full-stack development, data analytics,) Tj
+/F1 9 Tf
+1 0 0 1 48 680.5 Tm
+(AutoCAD technical draughtsmanship, and Environmental Science to solve real-world problems across software,) Tj
+/F1 9 Tf
+1 0 0 1 48 669.5 Tm
+(construction technology, property technology \(PropTech\), HealthTech, and sustainability.) Tj
+/F2 10.5 Tf
+1 0 0 1 48 651.5 Tm
+(TECHNICAL EXPERTISE) Tj
+/F1 9 Tf
+1 0 0 1 48 637 Tm
+(Languages: Python, JavaScript, TypeScript, Go  |  Frontend: React, HTML5, CSS3) Tj
+/F1 9 Tf
+1 0 0 1 48 626 Tm
+(Backend & Data: FastAPI, REST APIs, Pydantic, SQLAlchemy, SQLite, SQL, Prisma) Tj
+/F1 9 Tf
+1 0 0 1 48 615 Tm
+(Applied AI: LLMs, RAG, AI Application Development, AI Agent Workflows, Gemini, Intelligent Automation) Tj
+/F1 9 Tf
+1 0 0 1 48 604 Tm
+(CAD & Domain: AutoCAD, CAD, Technical Draughtsmanship, Data Analysis, Environmental Science, PropTech) Tj
+/F2 10.5 Tf
+1 0 0 1 48 586 Tm
+(PROFESSIONAL EXPERIENCE) Tj
+/F2 9.5 Tf
+1 0 0 1 48 571.5 Tm
+(Softcom Limited - Data Analyst \(Jan 2024 - Nov 2025\)) Tj
+/F1 8.8 Tf
+1 0 0 1 48 560 Tm
+(- Collected, cleaned, and analysed datasets; generated business insights for decision-making.) Tj
+/F1 8.8 Tf
+1 0 0 1 48 549.2 Tm
+(- Built and maintained dashboards and reports using SQL and Python; tracked KPIs with product & operations.) Tj
+/F1 8.8 Tf
+1 0 0 1 48 538.4000000000001 Tm
+(- Documented data processes and communicated findings through visualisation to non-technical stakeholders.) Tj
+/F2 9.5 Tf
+1 0 0 1 48 524.6000000000001 Tm
+(Olu-mercy Farms - Farm Data Analyst \(Oct 2021 - Mar 2026\)) Tj
+/F1 8.8 Tf
+1 0 0 1 48 513.1000000000001 Tm
+(- Analysed feeding patterns, growth rates, water quality, feed conversion ratios, and sales demand.) Tj
+/F1 8.8 Tf
+1 0 0 1 48 502.3000000000001 Tm
+(- Designed digital operational records, monitored biosecurity risks, and supported sustainability forecasting.) Tj
+/F2 9.5 Tf
+1 0 0 1 48 488.5000000000001 Tm
+(Transquisite Consulting - Customer Service Assistant \(Jun 2023 - Dec 2023\)) Tj
+/F1 8.8 Tf
+1 0 0 1 48 477.0000000000001 Tm
+(- Managed email & live chat inquiries, maintained CRM records, and achieved 95%+ reported satisfaction.) Tj
+/F2 9.5 Tf
+1 0 0 1 48 463.2000000000001 Tm
+(Dannycare Schools - Subject Teacher \(Sep 2018 - Sep 2021\)) Tj
+/F1 8.8 Tf
+1 0 0 1 48 451.7000000000001 Tm
+(- Delivered instruction, developed learning materials, mentored students, and supported exam preparation.) Tj
+/F2 10.5 Tf
+1 0 0 1 48 433.9000000000001 Tm
+(PROFESSIONAL DEVELOPMENT & TECHNICAL TRAINING) Tj
+/F2 9.5 Tf
+1 0 0 1 48 419.4000000000001 Tm
+(Learn2Earn NG - Software Engineering Training \(Feb 2026 - Present\)) Tj
+/F1 8.8 Tf
+1 0 0 1 48 407.9000000000001 Tm
+(- Structured software engineering learning and practical technical development.) Tj
+/F2 10.5 Tf
+1 0 0 1 48 390.1000000000001 Tm
+(SELECTED PROJECTS & CONCEPTS) Tj
+/F1 8.8 Tf
+1 0 0 1 48 375.6000000000001 Tm
+(- FocusTellisense AI: Hybrid wellbeing & safety desktop app \(Electron, React, TypeScript, SmartSpectra SDK\).) Tj
+/F1 8.8 Tf
+1 0 0 1 48 364.80000000000007 Tm
+(- Focus Telehealth AI: Privacy-first Android concept \(Kotlin, Jetpack Compose, Gemini Nano, safety red-flags\).) Tj
+/F1 8.8 Tf
+1 0 0 1 48 354.00000000000006 Tm
+(- ProjiVue: PropTech construction assurance platform \(Web, Cloudflare R2, geotagged evidence, RBAC, AI\).) Tj
+/F1 8.8 Tf
+1 0 0 1 48 343.20000000000005 Tm
+(- AutoSettle AI: Workflow automation & settlement concept with deterministic rule gates and audit logs.) Tj
+/F1 8.8 Tf
+1 0 0 1 48 332.40000000000003 Tm
+(- Document Intelligence Platform: End-to-end RAG Q&A learning build \(ingestion, chunking, embeddings, LLM\).) Tj
+/F2 10.5 Tf
+1 0 0 1 48 314.6 Tm
+(EDUCATION & CERTIFICATIONS) Tj
+/F1 8.8 Tf
+1 0 0 1 48 300.1 Tm
+(- B.Sc. Environmental Science - National Open University of Nigeria \(NOUN\), 2020) Tj
+/F1 8.8 Tf
+1 0 0 1 48 289.3 Tm
+(- Certifications: Introduction to Python | Google AI Essentials | Foundations: Data, Data, Everywhere) Tj
+ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+4854
+%%EOF

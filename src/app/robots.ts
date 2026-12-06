@@ -1,0 +1,16 @@
+import type { MetadataRoute } from "next";
+import { profileData } from "@/data/profile";
+
+export default function robots(): MetadataRoute.Robots {
+  const baseUrl = profileData.siteUrl.replace(/\/$/, "");
+  return {
+    rules: [
+      {
+        userAgent: "*",
+        allow: "/",
+        disallow: ["/api/"],
+      },
+    ],
+    sitemap: `${baseUrl}/sitemap.xml`,
+  };
+}
