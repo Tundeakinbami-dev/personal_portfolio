@@ -29,11 +29,11 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(profileData.siteUrl),
   title: {
-    default: `${profileData.name} | Full-Stack Developer, Applied AI Engineer & AutoCAD Draughtsman`,
+    default: `${profileData.name} | Full-Stack Developer & Applied AI Software Engineer`,
     template: `%s | ${profileData.name}`,
   },
   description:
-    "Engineering portfolio of Babatunde Abidemi Akinbami — Full-Stack Developer, Applied AI & Software Engineer, Data Analyst, and AutoCAD Technical Draughtsman building practical software across AI, PropTech, Construction Technology, and Sustainability.",
+    "Engineering portfolio of Babatunde Abidemi Akinbami — Full-Stack Developer, Applied AI & Software Engineer, and Data Analyst building practical software across AI, PropTech, and Sustainability.",
   keywords: [
     "Babatunde Abidemi Akinbami",
     "Full-Stack Developer",
@@ -41,9 +41,9 @@ export const metadata: Metadata = {
     "Software Engineer",
     "Python Developer",
     "AI Application Developer",
-    "AutoCAD Technical Draughtsman",
+    "Data Analyst",
     "PropTech Developer",
-    "Construction Technology",
+    "Cybersecurity",
     "Software Development",
   ],
   authors: [{ name: profileData.name, url: profileData.siteUrl }],
@@ -84,7 +84,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         sameAs: [
           profileData.contact.linkedin,
           profileData.contact.githubUrl,
-          profileData.contact.cadServiceUrl,
         ],
         alumniOf: {
           "@type": "CollegeOrUniversity",
@@ -97,7 +96,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           "Python",
           "TypeScript",
           "FastAPI",
-          "AutoCAD",
+          "Cybersecurity",
           "Data Analytics",
           "PropTech",
           "Environmental Science",

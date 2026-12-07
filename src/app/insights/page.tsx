@@ -6,7 +6,7 @@ import { InsightsBrowser } from "@/components/insights/insights-browser";
 
 export const metadata: Metadata = {
   title: "Insights & Technical Writing",
-  description: `Technical essays and engineering notes by ${profileData.name} covering RAG pipelines, FastAPI AI architecture, PropTech, AutoCAD, and operational data analytics.`,
+  description: `Technical essays and engineering notes by ${profileData.name} covering RAG pipelines, FastAPI AI architecture, PropTech, and operational data analytics.`,
   alternates: {
     canonical: "/insights",
   },

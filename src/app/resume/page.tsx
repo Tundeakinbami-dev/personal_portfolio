@@ -59,8 +59,6 @@ export default function ResumePage() {
               <span>linkedin.com/in/akinbamitunde</span>
               <span>·</span>
               <span>github.com/{profileData.contact.githubUsername}</span>
-              <span>·</span>
-              <span>{profileData.contact.cadServiceUrl}</span>
             </div>
           </header>
 

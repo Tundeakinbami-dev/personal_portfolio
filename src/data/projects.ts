@@ -304,7 +304,7 @@ export const featuredProjects: ProjectItem[] = [
     ],
     proposedSolution:
       "A web-based construction assurance system combining timestamped and geotagged site evidence stored in Cloudflare R2, structured milestone tracking, expense logs, role-based access control, and AI-assisted evidence analysis.",
-    role: "Founder & Full-Stack Product Engineer — bridging domain understanding from AutoCAD/built-environment workflows with web architecture, object storage, and AI verification concepts.",
+    role: "Founder & Full-Stack Product Engineer — designing the web architecture, Cloudflare R2 object storage flows, RBAC model, and AI evidence verification concepts.",
     technicalArchitectureSummary:
       "Role-scoped web client communicating with a structured API layer that validates milestone submissions, stores immutable site media in Cloudflare R2 object storage, logs financial disbursements, and runs AI-assisted analysis on uploaded progress evidence.",
     architectureFlow: [
@@ -348,7 +348,6 @@ export const featuredProjects: ProjectItem[] = [
     ],
     plannedFeatures: [
       "Automated AI-assisted visual progress comparison across milestone snapshots",
-      "CAD drawing overlay / floor-plan pin mapping for site inspection photos",
       "Multi-currency milestone ledger export for diaspora owners",
     ],
     engineeringChallenges: [
@@ -375,11 +374,11 @@ export const featuredProjects: ProjectItem[] = [
         "Platform currently in development — no public production deployment claimed.",
     },
     lessonsLearned: [
-      "Domain insight from technical draughtsmanship directly sharpens how construction milestones and evidence should be structured in software.",
+      "Structuring field evidence around explicit financial milestones dramatically improves accountability for remote property owners.",
     ],
     futureImprovements: [
       "Offline-first mobile upload queue for low-connectivity construction sites",
-      "Integration with AutoCAD sheet references so site photos tie to specific drawing zones",
+      "Automated milestone discrepancy summaries for owner review",
     ],
     featured: true,
   },
@@ -430,10 +429,12 @@ export const featuredProjects: ProjectItem[] = [
       },
     ],
     techStack: [
+      "Next.js",
+      "TypeScript",
+      "Prisma",
+      "SQLite",
       "Python",
       "FastAPI (Planned / Exploratory)",
-      "TypeScript",
-      "SQL / Relational Modelling",
       "AI Workflow Integration",
     ],
     implementedFeatures: [

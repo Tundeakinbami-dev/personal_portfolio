@@ -45,7 +45,6 @@ export interface ProfileConfig {
       value: string;
     };
     locationLabel: string;
-    cadServiceUrl: string;
   };
   resume: {
     pdfPath: string;
@@ -59,7 +58,7 @@ export const profileData: ProfileConfig = {
   name: "Babatunde Abidemi Akinbami",
   shortName: "Babatunde Akinbami",
   primaryTitle:
-    "Full-Stack Developer | Applied AI & Software Engineer | AutoCAD Technical Draughtsman",
+    "Full-Stack Developer | Applied AI & Software Engineer | Data Analyst",
   tagline:
     "Building practical AI-powered applications and intelligent technology solutions for real-world problems.",
   heroHeadline:
@@ -78,10 +77,10 @@ export const profileData: ProfileConfig = {
     initials: "BA",
   },
   aboutParagraphs: [
-    "I am a Full-Stack Developer and Applied AI enthusiast passionate about designing, developing, and building practical technology solutions that address real-world challenges.",
-    "My technical journey spans frontend and backend development, artificial intelligence, API integration, database systems, and intelligent automation.",
-    "Beyond software engineering, I bring experience in AutoCAD and technical draughtsmanship, data analytics, and an academic foundation in Environmental Science and Resource Management.",
-    "I am particularly interested in the intersection of AI, construction, architecture, property development, and sustainability, where technology can improve operational efficiency, transparency, and decision-making.",
+    "I am a Full-Stack Developer and Applied AI practitioner passionate about designing, developing, and building practical technology solutions that address real-world challenges.",
+    "My technical journey spans frontend and backend development, artificial intelligence, API integration, database systems, cybersecurity fundamentals, and intelligent automation.",
+    "Beyond software engineering, I bring experience in operational data analytics and an academic foundation in Environmental Science and Resource Management.",
+    "I am particularly interested in the intersection of AI, digital health, property technology, and sustainability, where software can improve operational efficiency, transparency, and decision-making.",
     "I enjoy taking ideas from concept to implementation, understanding complex problems, designing technical solutions, and developing functional digital products.",
     "My goal is to continue growing as an engineering professional while contributing to innovative products that create meaningful impact.",
   ],
@@ -93,7 +92,7 @@ export const profileData: ProfileConfig = {
       description:
         "Designing structured frontend interfaces, typed REST APIs, relational data models, and desktop or mobile software built for maintainability and clarity.",
       highlights: [
-        "React, TypeScript, Next.js & Electron",
+        "React, Next.js, TypeScript & Electron",
         "FastAPI, Pydantic, SQLAlchemy & Prisma",
         "API integration, testing & debugging",
       ],
@@ -111,15 +110,15 @@ export const profileData: ProfileConfig = {
       ],
     },
     {
-      id: "cad-built-environment",
-      title: "Technical Draughtsmanship & Built Environment",
-      subtitle: "AutoCAD & Construction Technology",
+      id: "cybersecurity-systems",
+      title: "Cybersecurity & Systems Engineering",
+      subtitle: "Application Security & Network Analysis",
       description:
-        "Combining AutoCAD technical drawing and architectural workflow comprehension with PropTech software designed to improve project accountability.",
+        "Applying security testing fundamentals, network traffic analysis, and authentication design alongside peer-to-peer systems programming in Go.",
       highlights: [
-        "AutoCAD & engineering drawing interpretation",
-        "Construction progress assurance concepts",
-        "PropTech & remote investor visibility",
+        "Nmap, Wireshark, Suricata & OWASP ZAP",
+        "Multifactor authentication & vulnerability review",
+        "Go, algorithms & Linux (Ubuntu) tooling",
       ],
     },
     {
@@ -127,9 +126,9 @@ export const profileData: ProfileConfig = {
       title: "Data Analytics & Environmental Sustainability",
       subtitle: "Evidence-Driven Resource Decisions",
       description:
-        "Applying SQL, Python, operational KPI tracking, and a B.Sc. in Environmental Science to translate raw operational records into actionable decisions.",
+        "Applying SQL, Python, operational KPI tracking, and a B.Sc. in Environmental Science and Resource Management to translate raw operational records into actionable decisions.",
       highlights: [
-        "SQL & Python reporting pipelines",
+        "SQL & Python (Pandas) reporting pipelines",
         "Agricultural & enterprise KPI analysis",
         "Environmental resource management grounding",
       ],
@@ -137,32 +136,32 @@ export const profileData: ProfileConfig = {
   ],
   journeyTimeline: [
     {
-      period: "2018 – 2022",
-      title: "STEM Instruction, Mentoring & Environmental Science Foundation",
-      domain: "Education & Environmental Science",
+      period: "2014 – 2020",
+      title: "Environmental Science & Resource Management Foundation",
+      domain: "Academic Foundation (NOUN)",
       summary:
-        "Completed B.Sc. Environmental Science and Resource Management at NOUN (2014 – 2022) while teaching Mathematics & Physics, developing learning materials, and mentoring students at Dannycare Schools (2018 – 2021).",
+        "Completed B.Sc. Environmental Science and Resource Management at the National Open University of Nigeria (2014 – 2020), building analytical grounding in environmental systems and sustainability.",
     },
     {
-      period: "2021 – 2023",
-      title: "Operational Data Analysis & Stakeholder Communication",
-      domain: "Agricultural Operations & Client Service",
+      period: "2018 – 2021",
+      title: "STEM Instruction & Analytical Mentoring",
+      domain: "Mathematics & Physics Education",
       summary:
-        "Managed farm analytics, feed conversion tracking, and digital operational records at Olu-mercy Farms while handling remote client communications and CRM workflows at Transquisite Consulting (Jun – Dec 2023).",
+        "Taught Mathematics and Physics, developed supplementary learning materials, led problem-solving sessions, and mentored students at Dannycare Schools (Sep 2018 – Sep 2021).",
     },
     {
-      period: "2024 – 2025",
-      title: "Enterprise Data Analytics & Reporting Systems",
-      domain: "SQL, Python & BI Reporting",
+      period: "2021 – 2025",
+      title: "Operational Data Analysis & Farm Management",
+      domain: "Data Tracking & Forecasting",
       summary:
-        "Cleaned datasets, built SQL and Python dashboards, tracked KPIs, and partnered with product and operations teams at Softcom Limited.",
+        "Managed operations and analysed feeding patterns, growth rates, water quality, and feed-conversion trends while maintaining digital stock, sales, and forecasting records at Olu-mercy Farms (Oct 2021 – Dec 2025).",
     },
     {
       period: "2026 – Present",
-      title: "Full-Stack Software Engineering, Applied AI & PropTech",
+      title: "Full-Stack Software Engineering, Applied AI & Security",
       domain: "Software Architecture, AI & Technical Training",
       summary:
-        "Building applied AI, HealthTech, cybersecurity, and PropTech software prototypes while completing peer-to-peer Software Engineering Training at 01 Edu / Learn2Earn NG (2026 – Present) and uniting software engineering with AutoCAD drafting.",
+        "Building applied AI, HealthTech, cybersecurity, and PropTech software prototypes while completing peer-to-peer Software Engineering Training at 01 Edu / Learn2Earn NG (2026 – Present).",
     },
   ],
   contact: {
@@ -177,7 +176,6 @@ export const profileData: ProfileConfig = {
       value: "",
     },
     locationLabel: "Lagos, Nigeria · Open to Remote & International Collaboration",
-    cadServiceUrl: "https://higracearch.onrender.com",
   },
   resume: {
     pdfPath: "/resume/Babatunde-Abidemi-Akinbami-Resume.pdf",

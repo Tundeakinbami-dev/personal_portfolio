@@ -12,7 +12,7 @@ export function EducationSection() {
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeader
-          eyebrow="08 // Education & Certifications"
+          eyebrow="07 // Education & Certifications"
           title="Academic Foundation & Continuous Technical Learning"
           description="Combining formal academic grounding in Environmental Science with verified coursework in Python, AI essentials, and data foundations."
         />

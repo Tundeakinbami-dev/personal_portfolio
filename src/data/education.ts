@@ -21,7 +21,7 @@ export const educationEntries: EducationEntry[] = [
     institution: "National Open University of Nigeria (NOUN)",
     qualification: "Bachelor of Science (B.Sc.)",
     field: "Environmental Science and Resource Management",
-    period: "2014 – 2022",
+    period: "2014 – 2020",
     statusNote:
       "Academic foundation in environmental systems, sustainability, and resource management.",
   },

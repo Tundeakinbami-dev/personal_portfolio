@@ -9,7 +9,7 @@ export interface TrainingEntry {
 }
 
 export const trainingSectionMeta = {
-  eyebrow: "07 // Professional Development & Technical Training",
+  eyebrow: "06 // Professional Development & Technical Training",
   title: "Professional Development & Technical Training",
   description:
     "Structured software engineering training and hands-on technical development distinct from formal employment history.",

@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 import { profileData } from "@/data/profile";
 
-export const alt = `${profileData.name} — Full-Stack Developer, Applied AI & Software Engineer, AutoCAD Technical Draughtsman`;
+export const alt = `${profileData.name} — Full-Stack Developer, Applied AI & Software Engineer, Data Analyst`;
 export const size = {
   width: 1200,
   height: 630,
@@ -71,7 +71,7 @@ export default function Image() {
               color: "#C480FF",
             }}
           >
-            Full-Stack · Applied AI · AutoCAD
+            Full-Stack · Applied AI · Data
           </div>
         </div>
 

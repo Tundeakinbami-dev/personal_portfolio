@@ -72,16 +72,18 @@ export const skillCategories: SkillCategory[] = [
     ],
   },
   {
-    id: "technical-design",
-    title: "Technical Design & CAD",
+    id: "software-engineering",
+    title: "Software Engineering & Tools",
     disciplineBridge:
-      "Precision architectural drafting and spatial interpretation bridging physical plans with digital workflows.",
+      "Core engineering practices, environments, and collaboration workflows supporting maintainable digital products.",
     items: [
-      "AutoCAD Architectural Drafting",
-      "Floor Plans & Elevations",
-      "Sections & Site Layouts",
-      "DWG / PDF Outputs",
-      "Engineering Drawing",
+      "Git & GitHub",
+      "Linux (Ubuntu)",
+      "Windows",
+      "Software Testing",
+      "Debugging",
+      "Technical Documentation",
+      "Cross-Functional Collaboration",
     ],
   },
   {

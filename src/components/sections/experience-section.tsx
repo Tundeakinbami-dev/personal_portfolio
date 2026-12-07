@@ -12,9 +12,9 @@ export function ExperienceSection() {
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeader
-          eyebrow="06 // Professional Experience"
-          title="Applied Data, Operations, Instruction & Engineering Experience"
-          description="Verified employment history reflecting analytical rigor, stakeholder reporting, instructional mentoring, and software engineering."
+          eyebrow="05 // Professional Experience"
+          title="Applied Data, Operations & STEM Instruction Experience"
+          description="Verified employment history reflecting operational data analysis, resource management, analytical mentoring, and problem-solving."
         />
 
         <div className="mt-6 flex items-start gap-2.5 rounded-lg border border-border-subtle bg-background px-4 py-3 text-xs text-secondary">

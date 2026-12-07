@@ -4,7 +4,6 @@ import { AboutSection } from "@/components/sections/about-section";
 import { SkillsSection } from "@/components/sections/skills-section";
 import { ProjectsSection } from "@/components/sections/projects-section";
 import { ArchitectureSection } from "@/components/sections/architecture-section";
-import { CadSection } from "@/components/sections/cad-section";
 import { ExperienceSection } from "@/components/sections/experience-section";
 import { TrainingSection } from "@/components/sections/training-section";
 import { EducationSection } from "@/components/sections/education-section";
@@ -19,7 +18,6 @@ export default function HomePage() {
       <SkillsSection />
       <ProjectsSection />
       <ArchitectureSection />
-      <CadSection />
       <ExperienceSection />
       <TrainingSection />
       <EducationSection />

@@ -8,7 +8,7 @@ import {
   Cpu,
   Database,
   Download,
-  Compass,
+  ShieldCheck,
   Layers,
   MessageSquare,
   FileText,
@@ -30,10 +30,10 @@ const systemNodes = [
     icon: Cpu,
   },
   {
-    id: "cad",
-    label: "AutoCAD & PropTech",
-    detail: "Technical Draughtsmanship, Built Environment & ProjiVue",
-    icon: Compass,
+    id: "security",
+    label: "Security & PropTech",
+    detail: "OWASP ZAP, Nmap, Multifactor Auth & Cloudflare R2 Platforms",
+    icon: ShieldCheck,
   },
   {
     id: "data",
@@ -53,8 +53,8 @@ const heroFocusTiles = [
     label: "LLMs, RAG & Agents",
   },
   {
-    kicker: "Built Domain",
-    label: "AutoCAD & PropTech",
+    kicker: "Systems & Trust",
+    label: "Security & Data",
   },
 ];
 
@@ -212,7 +212,7 @@ export function HeroSection() {
                           {profileData.avatar.initials}
                         </span>
                         <span className="mt-0.5 font-mono text-[9px] font-semibold uppercase tracking-widest text-accent">
-                          ENG · CAD
+                          DEV · AI
                         </span>
                       </div>
                     )}

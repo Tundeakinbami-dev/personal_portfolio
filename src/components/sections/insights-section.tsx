@@ -16,9 +16,9 @@ export function InsightsSection() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
           <SectionHeader
-            eyebrow="09 // Insights & Technical Writing"
+            eyebrow="08 // Insights & Technical Writing"
             title="Engineering Notes, Architecture Essays & Reflections"
-            description="Structured writing on RAG systems, FastAPI AI boundaries, PropTech accountability, AutoCAD workflows, and operational data analytics."
+            description="Structured writing on RAG systems, FastAPI AI boundaries, PropTech accountability, and operational data analytics."
           />
 
           <Link

@@ -7,7 +7,6 @@ import {
   Sparkles,
   Shield,
   Wrench,
-  Compass,
   LineChart,
 } from "lucide-react";
 import { skillCategories } from "@/data/skills";
@@ -21,7 +20,6 @@ const categoryIcons: Record<string, React.ComponentType<{ className?: string }>>
   "artificial-intelligence": Sparkles,
   cybersecurity: Shield,
   "software-engineering": Wrench,
-  "technical-design": Compass,
   "data-and-domain": LineChart,
 };
 
@@ -48,7 +46,7 @@ export function SkillsSection() {
             <span>02 // Technical Expertise</span>
           </div>
           <h2 className="mt-2.5 font-heading text-2xl font-extrabold tracking-tight text-[#F3F4F6] sm:text-3xl lg:text-[2.15rem]">
-            Capabilities Across Software, Applied AI, CAD &amp; Data
+            Capabilities Across Software, Applied AI, Security &amp; Data
           </h2>
           <p className="mt-3 text-base leading-relaxed text-[#D1D5DB] sm:text-[1.05rem]">
             Organized by engineering discipline rather than arbitrary percentage

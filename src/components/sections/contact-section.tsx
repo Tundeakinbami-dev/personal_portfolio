@@ -91,9 +91,9 @@ export function ContactSection() {
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeader
-          eyebrow="10 // Resume & Contact"
+          eyebrow="09 // Resume & Contact"
           title="Let’s Build Practical Technology Together"
-          description="Reach out for software engineering opportunities, applied AI product builds, PropTech concepts, data analytics collaboration, or AutoCAD technical drafting."
+          description="Reach out for software engineering opportunities, applied AI product builds, PropTech concepts, or data analytics collaboration."
         />
 
         <div className="mt-10 grid gap-8 lg:grid-cols-12">

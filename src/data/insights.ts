@@ -142,8 +142,8 @@ def evaluate_safety_boundary(payload: TriageInput) -> dict[str, str]:
       },
     ],
     relatedSlugs: [
+      "proptech-construction-assurance-architecture",
       "understanding-rag-architecture",
-      "autocad-and-software-built-environment",
     ],
   },
   {
@@ -170,43 +170,14 @@ def evaluate_safety_boundary(payload: TriageInput) -> dict[str, str]:
         ],
         bullets: [
           "Role-Based Access Control (RBAC): Clear separation between contractor submissions, supervisor verifications, and owner approvals.",
-          "Immutable Media Storage: Using Cloudflare R2 to store timestamped, geotagged site photos and technical drawings cleanly.",
+          "Immutable Media Storage: Using Cloudflare R2 to store timestamped, geotagged site photos and project documents cleanly.",
           "Milestone-Linked Expense Tracking: Every cost entry connects directly to a defined stage of work.",
           "AI-Assisted Review: Summarizing submitted evidence and highlighting discrepancies for human decision-makers.",
         ],
       },
     ],
     relatedSlugs: [
-      "autocad-and-software-built-environment",
-      "applying-data-analytics-traditional-industries",
-    ],
-  },
-  {
-    slug: "autocad-and-software-built-environment",
-    title: "Bridging AutoCAD Technical Draughtsmanship and Modern Software Engineering",
-    category: "Built Environment & CAD",
-    publishedLabel: "Multidisciplinary Essay",
-    readingTime: "4 min read",
-    summary:
-      "Why technical drawing discipline—precision, spatial hierarchy, layer conventions, and clear specification—makes software engineers stronger system builders in PropTech and Construction Tech.",
-    tags: ["AutoCAD", "CAD", "Construction Technology", "System Design", "Built Environment"],
-    sections: [
-      {
-        heading: "Shared Principles Between CAD and Software Architecture",
-        paragraphs: [
-          "At first glance, AutoCAD technical draughtsmanship and full-stack software engineering look like separate worlds. In reality, both demand decomposing complex physical or logical systems into clean, unambiguous layers.",
-          "In CAD, disciplined layer naming, dimensional tolerances, and clear annotations prevent costly site errors. In software engineering, typed interfaces, database constraints, and modular architecture serve the exact same purpose.",
-        ],
-      },
-      {
-        heading: "Why Domain Literacy Matters in PropTech",
-        paragraphs: [
-          "Software built for architects, engineers, and property owners fails when developers misunderstand how drawings, site schedules, and building phases actually work. Combining AutoCAD fluency with Environmental Science and full-stack development lets me design digital tools that reflect real construction workflows.",
-        ],
-      },
-    ],
-    relatedSlugs: [
-      "proptech-construction-assurance-architecture",
+      "building-ai-apps-fastapi-pydantic",
       "applying-data-analytics-traditional-industries",
     ],
   },
@@ -223,7 +194,7 @@ def evaluate_safety_boundary(payload: TriageInput) -> dict[str, str]:
       {
         heading: "From Scattered Logs to Measurable Decisions",
         paragraphs: [
-          "Across both agricultural operations at Olu-mercy Farms and enterprise analytics at Softcom Limited, the highest-leverage first step was rarely complex modelling—it was standardizing how raw operational data was captured, cleaned, and documented.",
+          "Across agricultural operations at Olu-mercy Farms and structured operational analytics, the highest-leverage first step was rarely complex modelling—it was standardizing how raw operational data was captured, cleaned, and documented.",
           "Tracking feeding patterns, water quality, and feed conversion ratios directly connects operational efficiency with environmental sustainability: reducing waste lowers both cost and resource strain.",
         ],
       },

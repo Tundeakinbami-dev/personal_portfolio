@@ -1,10 +1,10 @@
 import * as React from "react";
-import { Code2, Cpu, Compass, BarChart3, Milestone } from "lucide-react";
+import { Code2, Cpu, ShieldCheck, BarChart3, Milestone } from "lucide-react";
 import { profileData } from "@/data/profile";
 import { SectionHeader } from "@/components/ui/section-header";
 import { FadeInView } from "@/components/ui/motion-primitives";
 
-const dimensionIcons = [Code2, Cpu, Compass, BarChart3];
+const dimensionIcons = [Code2, Cpu, ShieldCheck, BarChart3];
 
 export function AboutSection() {
   return (
@@ -16,7 +16,7 @@ export function AboutSection() {
         <SectionHeader
           eyebrow="01 // About Me"
           title="Multidisciplinary Engineering Grounded in Real-World Systems"
-          description="Connecting software engineering, applied AI, AutoCAD draughtsmanship, operational data analytics, and environmental science as one cohesive problem-solving toolkit."
+          description="Connecting software engineering, applied AI, cybersecurity fundamentals, operational data analytics, and environmental science as one cohesive problem-solving toolkit."
         />
 
         {/* Narrative + 4 Dimensions */}
@@ -86,8 +86,8 @@ export function AboutSection() {
               </h3>
             </div>
             <p className="mt-1 text-sm text-muted">
-              How instruction, environmental science, technical drafting, and data
-              analytics converged into full-stack and applied AI engineering.
+              How instruction, environmental science, data analytics, and security
+              converged into full-stack and applied AI engineering.
             </p>
 
             <div className="mt-6 grid gap-6 md:grid-cols-2 lg:grid-cols-4">

@@ -2,7 +2,7 @@
 
 import * as React from "react";
 import Link from "next/link";
-import { ArrowUp, ExternalLink, Mail } from "lucide-react";
+import { ArrowUp, Mail } from "lucide-react";
 import { GithubIcon, LinkedinIcon } from "@/components/ui/brand-icons";
 import { profileData } from "@/data/profile";
 
@@ -67,11 +67,6 @@ export function Footer() {
               </h3>
               <ul className="mt-3 space-y-2 text-sm">
                 <li>
-                  <Link href="/#cad" className="text-secondary hover:text-accent">
-                    CAD &amp; Draughtsmanship
-                  </Link>
-                </li>
-                <li>
                   <Link href="/#experience" className="text-secondary hover:text-accent">
                     Experience
                   </Link>
@@ -128,17 +123,6 @@ export function Footer() {
                   >
                     <GithubIcon className="h-3.5 w-3.5" />
                     <span>GitHub</span>
-                  </a>
-                </li>
-                <li>
-                  <a
-                    href={profileData.contact.cadServiceUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 text-secondary hover:text-accent"
-                  >
-                    <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
-                    <span>Architectural Services</span>
                   </a>
                 </li>
               </ul>

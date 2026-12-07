@@ -13,7 +13,6 @@ const navItems = [
   { label: "Expertise", href: "/#skills" },
   { label: "Projects", href: "/#projects" },
   { label: "Architecture", href: "/#architecture" },
-  { label: "CAD Design", href: "/#cad" },
   { label: "Experience", href: "/#experience" },
   { label: "Insights", href: "/insights" },
 ];
@@ -52,7 +51,7 @@ export function Navbar() {
               {profileData.shortName}
             </span>
             <span className="hidden font-mono text-[10px] tracking-wider uppercase text-muted sm:block">
-              Software · Applied AI · CAD
+              Software · Applied AI · Data
             </span>
           </div>
         </Link>
