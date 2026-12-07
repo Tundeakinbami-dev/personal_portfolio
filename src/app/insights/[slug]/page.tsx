@@ -142,8 +142,8 @@ export default async function InsightArticlePage(
             ) : null}
 
             {section.codeBlock ? (
-              <div className="overflow-hidden rounded-xl border border-border-strong bg-[#181A1F] text-[#F8FAFC]">
-                <div className="flex items-center justify-between border-b border-[#2F333F] bg-[#20232A] px-4 py-2 font-mono text-xs">
+              <div className="overflow-hidden rounded-xl border border-border-strong bg-[#141517] text-[#F3F4F6]">
+                <div className="flex items-center justify-between border-b border-[#2E3037] bg-[#1D1E22] px-4 py-2 font-mono text-xs">
                   <span className="inline-flex items-center gap-2 text-[#9CA3AF]">
                     <Code2 className="h-3.5 w-3.5 text-[#C480FF]" aria-hidden="true" />
                     <span>{section.codeBlock.filename}</span>

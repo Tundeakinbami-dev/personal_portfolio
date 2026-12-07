@@ -69,17 +69,17 @@ export function HeroSection() {
       id="hero"
       className="relative overflow-hidden border-b border-border-subtle bg-surface"
     >
-      {/* Subtle Picto-inspired ambient radial glow + engineering grid */}
+      {/* Subtle ambient glow + engineering grid */}
       <div
         className="pointer-events-none absolute inset-0 bg-blueprint-grid opacity-45"
         aria-hidden="true"
       />
       <div
-        className="pointer-events-none absolute -right-28 -top-24 h-[500px] w-[500px] rounded-full bg-[#DA4DF1]/12 blur-3xl dark:bg-[#A53DFF]/16"
+        className="pointer-events-none absolute -right-28 -top-24 h-[500px] w-[500px] rounded-full bg-accent/12 blur-3xl"
         aria-hidden="true"
       />
       <div
-        className="pointer-events-none absolute -bottom-24 left-12 h-[360px] w-[360px] rounded-full bg-[#C4F5E9]/40 blur-3xl dark:bg-[#A53DFF]/10"
+        className="pointer-events-none absolute -bottom-24 left-12 h-[360px] w-[360px] rounded-full bg-accent/8 blur-3xl"
         aria-hidden="true"
       />
 
@@ -147,12 +147,12 @@ export function HeroSection() {
               </Link>
             </div>
 
-            {/* Picto-inspired grounded 3-tile focus bar (authentic disciplines, zero fake stats) */}
+            {/* Grounded 3-tile focus bar */}
             <div className="mt-10 grid max-w-xl grid-cols-1 gap-3 sm:grid-cols-3">
               {heroFocusTiles.map((tile) => (
                 <div
                   key={tile.label}
-                  className="rounded-xl border border-[#E7D6FF] bg-elevated px-4 py-3.5 dark:border-border-subtle"
+                  className="rounded-xl border border-border-subtle bg-elevated px-4 py-3.5"
                 >
                   <p className="font-mono text-[10px] font-semibold uppercase tracking-wider text-accent">
                     {tile.kicker}

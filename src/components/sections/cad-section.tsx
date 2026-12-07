@@ -149,7 +149,7 @@ export function CadSection() {
               >
                 <div>
                   {/* Preview Area */}
-                  <div className="relative aspect-[16/10] w-full border-b border-border-subtle bg-white">
+                  <div className="relative aspect-[16/10] w-full border-b border-border-subtle bg-[#E5E7EB]">
                     {item.imageSrc ? (
                       <>
                         <button
@@ -256,7 +256,7 @@ export function CadSection() {
                 <X className="h-4 w-4" aria-hidden="true" />
               </button>
             </div>
-            <div className="relative mt-4 aspect-[16/10] w-full overflow-hidden rounded-lg border border-border-subtle bg-white">
+            <div className="relative mt-4 aspect-[16/10] w-full overflow-hidden rounded-lg border border-border-subtle bg-[#E5E7EB]">
               <Image
                 src={lightboxItem.fullSizeSrc ?? lightboxItem.imageSrc ?? ""}
                 alt={lightboxItem.title}

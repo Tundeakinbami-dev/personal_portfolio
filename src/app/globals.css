@@ -3,35 +3,35 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 :root {
-  --bg-primary: #f4f5f7;
-  --bg-surface: #ffffff;
-  --bg-elevated: #f6f0ff;
-  --text-primary: #132238;
-  --text-secondary: #556070;
-  --text-muted: #697484;
-  --border-subtle: #e6e8eb;
-  --border-strong: #d5d9e0;
-  --accent: #a53dff;
-  --accent-hover: #8e2be8;
-  --accent-soft: rgba(165, 61, 255, 0.12);
-  --grid-line: rgba(19, 34, 56, 0.035);
-  --card-shadow: 0 16px 40px -18px rgba(19, 34, 56, 0.12);
+  --bg-primary: #d5d7dc;
+  --bg-surface: #e1e3e8;
+  --bg-elevated: #c9ccd3;
+  --text-primary: #1a1b1e;
+  --text-secondary: #34373f;
+  --text-muted: #525661;
+  --border-subtle: #b8bcc5;
+  --border-strong: #9fa4b0;
+  --accent: #9333ea;
+  --accent-hover: #7e22ce;
+  --accent-soft: rgba(147, 51, 234, 0.14);
+  --grid-line: rgba(26, 27, 30, 0.05);
+  --card-shadow: 0 16px 40px -18px rgba(20, 21, 23, 0.18);
 }
 
 .dark {
-  --bg-primary: #181a1f;
-  --bg-surface: #20232a;
-  --bg-elevated: #2a2e38;
-  --text-primary: #f8fafc;
-  --text-secondary: #d4d8e1;
+  --bg-primary: #141517;
+  --bg-surface: #1d1e22;
+  --bg-elevated: #27292e;
+  --text-primary: #f3f4f6;
+  --text-secondary: #d1d5db;
   --text-muted: #9ca3af;
-  --border-subtle: #2f333f;
-  --border-strong: #404656;
+  --border-subtle: #2e3037;
+  --border-strong: #3f424b;
   --accent: #b05bff;
   --accent-hover: #c480ff;
   --accent-soft: rgba(176, 91, 255, 0.16);
-  --grid-line: rgba(255, 255, 255, 0.04);
-  --card-shadow: 0 16px 40px -16px rgba(0, 0, 0, 0.5);
+  --grid-line: rgba(255, 255, 255, 0.035);
+  --card-shadow: 0 16px 40px -16px rgba(0, 0, 0, 0.55);
 }
 
 @theme inline {
@@ -45,8 +45,8 @@
   --color-border-strong: var(--border-strong);
   --color-accent: var(--accent);
   --color-accent-hover: var(--accent-hover);
-  --font-sans: var(--font-work-sans), ui-sans-serif, system-ui, sans-serif;
-  --font-heading: var(--font-work-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-playfair-display), Georgia, "Times New Roman", serif;
+  --font-heading: var(--font-playfair-display), Georgia, "Times New Roman", serif;
   --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
 }
 
@@ -111,7 +111,7 @@ h4 {
 @media print {
   body {
     background: #ffffff !important;
-    color: #132238 !important;
+    color: #1a1b1e !important;
   }
   .no-print {
     display: none !important;

@@ -18,10 +18,10 @@ export default function Image() {
           display: "flex",
           flexDirection: "column",
           justifyContent: "space-between",
-          backgroundColor: "#181A1F",
-          color: "#F8FAFC",
+          backgroundColor: "#141517",
+          color: "#F3F4F6",
           padding: "64px",
-          border: "1px solid #2F333F",
+          border: "1px solid #2E3037",
         }}
       >
         <div
@@ -43,7 +43,7 @@ export default function Image() {
                 width: "48px",
                 height: "48px",
                 borderRadius: "8px",
-                backgroundColor: "#20232A",
+                backgroundColor: "#1D1E22",
                 border: "1px solid #B05BFF",
                 display: "flex",
                 alignItems: "center",
@@ -87,7 +87,7 @@ export default function Image() {
               fontSize: "52px",
               fontWeight: 700,
               lineHeight: 1.15,
-              color: "#FFFFFF",
+              color: "#F3F4F6",
             }}
           >
             {profileData.name}
@@ -96,7 +96,7 @@ export default function Image() {
             style={{
               fontSize: "26px",
               lineHeight: 1.4,
-              color: "#CBD5E1",
+              color: "#D1D5DB",
               maxWidth: "960px",
             }}
           >
@@ -108,7 +108,7 @@ export default function Image() {
           style={{
             display: "flex",
             justifyContent: "space-between",
-            borderTop: "1px solid #2F333F",
+            borderTop: "1px solid #2E3037",
             paddingTop: "24px",
             fontSize: "18px",
             color: "#9CA3AF",

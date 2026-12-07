@@ -12,7 +12,7 @@ export function ThemeProvider({
     <NextThemesProvider
       attribute="class"
       defaultTheme="dark"
-      storageKey="portfolio-theme-v2"
+      storageKey="portfolio-theme-v3"
       enableSystem={false}
       disableTransitionOnChange
     >
