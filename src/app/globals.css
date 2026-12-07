@@ -19,19 +19,19 @@
 }
 
 .dark {
-  --bg-primary: #0e1624;
-  --bg-surface: #132238;
-  --bg-elevated: #1c2e4a;
+  --bg-primary: #181a1f;
+  --bg-surface: #20232a;
+  --bg-elevated: #2a2e38;
   --text-primary: #f8fafc;
-  --text-secondary: #cbd5e1;
-  --text-muted: #94a3b8;
-  --border-subtle: #243754;
-  --border-strong: #334a6e;
+  --text-secondary: #d4d8e1;
+  --text-muted: #9ca3af;
+  --border-subtle: #2f333f;
+  --border-strong: #404656;
   --accent: #b05bff;
-  --accent-hover: #c27dff;
+  --accent-hover: #c480ff;
   --accent-soft: rgba(176, 91, 255, 0.16);
-  --grid-line: rgba(176, 91, 255, 0.06);
-  --card-shadow: 0 16px 40px -16px rgba(0, 0, 0, 0.45);
+  --grid-line: rgba(255, 255, 255, 0.04);
+  --card-shadow: 0 16px 40px -16px rgba(0, 0, 0, 0.5);
 }
 
 @theme inline {

@@ -18,10 +18,10 @@ export default function Image() {
           display: "flex",
           flexDirection: "column",
           justifyContent: "space-between",
-          backgroundColor: "#132238",
+          backgroundColor: "#181A1F",
           color: "#F8FAFC",
           padding: "64px",
-          border: "1px solid #243754",
+          border: "1px solid #2F333F",
         }}
       >
         <div
@@ -43,12 +43,12 @@ export default function Image() {
                 width: "48px",
                 height: "48px",
                 borderRadius: "8px",
-                backgroundColor: "#1B2D47",
+                backgroundColor: "#20232A",
                 border: "1px solid #B05BFF",
                 display: "flex",
                 alignItems: "center",
                 justifyContent: "center",
-                color: "#C27DFF",
+                color: "#C480FF",
                 fontSize: "20px",
                 fontWeight: 700,
               }}
@@ -58,7 +58,7 @@ export default function Image() {
             <div
               style={{
                 fontSize: "20px",
-                color: "#94A3B8",
+                color: "#9CA3AF",
                 letterSpacing: "0.06em",
               }}
             >
@@ -68,7 +68,7 @@ export default function Image() {
           <div
             style={{
               fontSize: "18px",
-              color: "#C27DFF",
+              color: "#C480FF",
             }}
           >
             Full-Stack · Applied AI · AutoCAD
@@ -108,14 +108,14 @@ export default function Image() {
           style={{
             display: "flex",
             justifyContent: "space-between",
-            borderTop: "1px solid #243754",
+            borderTop: "1px solid #2F333F",
             paddingTop: "24px",
             fontSize: "18px",
-            color: "#94A3B8",
+            color: "#9CA3AF",
           }}
         >
           <span>Software Architecture · RAG &amp; LLMs · PropTech · Data</span>
-          <span style={{ color: "#C27DFF" }}>{profileData.contact.email}</span>
+          <span style={{ color: "#C480FF" }}>{profileData.contact.email}</span>
         </div>
       </div>
     ),

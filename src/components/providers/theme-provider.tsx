@@ -11,8 +11,9 @@ export function ThemeProvider({
   return (
     <NextThemesProvider
       attribute="class"
-      defaultTheme="light"
-      enableSystem
+      defaultTheme="dark"
+      storageKey="portfolio-theme-v2"
+      enableSystem={false}
       disableTransitionOnChange
     >
       {children}
