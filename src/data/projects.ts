@@ -514,6 +514,38 @@ export const additionalProjects: AdditionalProjectItem[] = [
     repositoryPlaceholder: "Configure repository link in src/data/projects.ts",
   },
   {
+    id: "mfa-facial-auth",
+    name: "Multifactor Authentication Research & Implementation",
+    category: "Cybersecurity | Authentication Systems",
+    classification: "Learning & R&D Project",
+    status: "Completed Project Work",
+    summary:
+      "Researched multifactor authentication patterns and implemented a sign-in interface incorporating facial recognition as an additional verification layer.",
+    focusAreas: [
+      "Multifactor authentication (MFA) architecture",
+      "Facial recognition sign-in verification layer",
+      "Session and credential security design",
+    ],
+    techNotes: "Authentication workflows, facial recognition integration, security UI.",
+    repositoryPlaceholder: "GitHub profile: https://github.com/Tundeakinbami-dev",
+  },
+  {
+    id: "owasp-juice-shop-assessment",
+    name: "OWASP Juice Shop Vulnerability Assessment",
+    category: "Cybersecurity | Application Security",
+    classification: "Learning & R&D Project",
+    status: "Completed Project Work",
+    summary:
+      "Assessed the OWASP Juice Shop training application with OWASP ZAP (ZAProxy) and documented reproducible examples of SQL injection, cross-site scripting (XSS), and authentication weaknesses.",
+    focusAreas: [
+      "OWASP ZAP security scanning and traffic inspection",
+      "SQL injection & XSS vulnerability documentation",
+      "Authentication flaw identification & remediation notes",
+    ],
+    techNotes: "OWASP ZAP, Web Application Security, Vulnerability Reporting.",
+    repositoryPlaceholder: "GitHub profile: https://github.com/Tundeakinbami-dev",
+  },
+  {
     id: "experimental-ai-lab",
     name: "Experimental AI & Software Prototypes",
     category: "R&D | Automation | Data Tooling",

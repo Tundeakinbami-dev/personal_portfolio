@@ -233,12 +233,11 @@ export function ProjectsSection() {
               <FlaskConical className="h-5 w-5 text-accent" aria-hidden="true" />
               <div>
                 <h3 className="font-heading text-base font-bold text-foreground">
-                  Additional Concepts &amp; Experimental Builds (FollowBridge AI,
-                  SafePoint &amp; R&amp;D)
+                  Additional Concepts, Security &amp; Experimental Builds
                 </h3>
                 <p className="text-xs text-muted">
-                  Expand to explore multilingual communication, USSD continuity, and
-                  ongoing software experiments.
+                  Expand to explore FollowBridge AI, SafePoint, cybersecurity
+                  assessments, and ongoing software experiments.
                 </p>
               </div>
             </div>

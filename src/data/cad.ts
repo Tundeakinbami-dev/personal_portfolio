@@ -30,7 +30,7 @@ export const cadConfig = {
   serviceDescription:
     "Explore architectural drafting services or submit a project brief through the dedicated architectural portal.",
   authenticityNotice:
-    "Authentic Asset Policy: Only genuine drawings supplied by Babatunde Abidemi Akinbami are displayed here. Until original CAD exports or drawing images are placed in public/images/cad/ and linked in src/data/cad.ts, slots clearly indicate that original assets are pending upload.",
+    "Authentic Asset Policy: All drawings displayed below are genuine AutoCAD architectural sheets supplied by Babatunde Abidemi Akinbami, exported from original DWG/PDF project plots.",
 };
 
 export const cadCapabilities: CadCapability[] = [
@@ -63,72 +63,61 @@ export const cadCapabilities: CadCapability[] = [
 
 export const cadCategories: CadCategory[] = [
   "All",
-  "Architectural Drawings",
   "Floor Plans",
+  "Architectural Drawings",
   "Technical Drawings",
-  "CAD Screenshots",
-  "Engineering Drawing Samples",
 ];
 
 export const cadGalleryItems: CadDrawingItem[] = [
   {
-    id: "slot-architectural-elevation",
-    title: "Architectural Drawing Slot",
-    category: "Architectural Drawings",
-    description:
-      "Reserved slot for supplied architectural elevation or site layout drawing. Add your exported PNG/JPG/WebP in public/images/cad/ and configure src/data/cad.ts.",
-    workflowTools: ["AutoCAD", "Layer Management", "Plot Layout"],
-    imageSrc: null,
-    fullSizeSrc: null,
-    status: "Awaiting Supplied Asset",
-    scaleOrMetadata: "Slot 01 · Architectural Sheet",
-  },
-  {
-    id: "slot-floor-plan",
-    title: "Floor Plan Layout Slot",
+    id: "residential-first-floor-2026",
+    title: "Proposed Residential Building — First Floor Plan",
     category: "Floor Plans",
     description:
-      "Reserved slot for supplied residential or commercial floor plan with room scheduling and dimensional annotations.",
-    workflowTools: ["AutoCAD", "Dimensioning", "Spatial Planning"],
-    imageSrc: null,
-    fullSizeSrc: null,
-    status: "Awaiting Supplied Asset",
-    scaleOrMetadata: "Slot 02 · Floor Plan",
+      "Detailed first-floor architectural plan drafted in AutoCAD featuring three bedrooms, en-suite WC & baths, gym, private lounge, upper lobby, verandahs, sectional callouts (M-M, N-N), and full millimeter dimensioning.",
+    workflowTools: [
+      "AutoCAD",
+      "Floor Plan Drafting",
+      "Millimeter Dimensioning",
+      "Section Callouts",
+    ],
+    imageSrc: "/images/cad/residential-first-floor-2026.png",
+    fullSizeSrc: "/images/cad/residential-first-floor-2026.png",
+    status: "Supplied",
+    scaleOrMetadata: "Scale 1:100 · Sheet 04/16 · Sept 2026",
   },
   {
-    id: "slot-technical-detail",
-    title: "Technical Detail Drawing Slot",
+    id: "commercial-floor-plan-2021",
+    title: "Proposed Commercial Building — Multi-Shop Floor Plan",
+    category: "Architectural Drawings",
+    description:
+      "Commercial retail layout prepared for HG & Tee Architectural Designs & Constructions showing three shop bays, shared toilet facility, front and side terraces, external stairwell, structural column grid, and cross-section lines.",
+    workflowTools: [
+      "AutoCAD",
+      "Commercial Layout",
+      "Column Grid & Hatching",
+      "PDF Plot Layout",
+    ],
+    imageSrc: "/images/cad/commercial-floor-plan-2021.png",
+    fullSizeSrc: "/images/cad/commercial-floor-plan-2021.png",
+    status: "Supplied",
+    scaleOrMetadata: "Scale 1:100 · Sheet 04/10 · Nov 2021",
+  },
+  {
+    id: "typical-first-floor-2022",
+    title: "Typical First Floor Plan (Units A–D) — Sections X-X & Y-Y",
     category: "Technical Drawings",
     description:
-      "Reserved slot for supplied construction detail, section callout, or technical specification drawing.",
-    workflowTools: ["AutoCAD", "Technical Drafting", "Standards"],
-    imageSrc: null,
-    fullSizeSrc: null,
-    status: "Awaiting Supplied Asset",
-    scaleOrMetadata: "Slot 03 · Detail Sheet",
-  },
-  {
-    id: "slot-cad-workspace",
-    title: "CAD Workspace & Layer Structure Slot",
-    category: "CAD Screenshots",
-    description:
-      "Reserved slot for an authentic AutoCAD viewport screenshot demonstrating layer organization and drafting discipline.",
-    workflowTools: ["AutoCAD", "CAD Workflow", "Revision Control"],
-    imageSrc: null,
-    fullSizeSrc: null,
-    status: "Awaiting Supplied Asset",
-    scaleOrMetadata: "Slot 04 · Workspace Capture",
-  },
-  {
-    id: "slot-engineering-sample",
-    title: "Engineering Drawing Sample Slot",
-    category: "Engineering Drawing Samples",
-    description:
-      "Reserved slot for supplied engineering geometry, orthographic projection, or schematic layout drawing.",
-    workflowTools: ["Engineering Drawing", "CAD", "Annotation"],
-    imageSrc: null,
-    fullSizeSrc: null,
-    status: "Awaiting Supplied Asset",
-    scaleOrMetadata: "Slot 05 · Engineering Sheet",
+      "Multi-unit typical upper floor drawing featuring paired en-suite bedrooms with walk-in closets, private lounge, library, stair hall, verandah head-beam annotation, and orthogonal X-X / Y-Y section references.",
+    workflowTools: [
+      "AutoCAD",
+      "Technical Drafting",
+      "Layer Standards",
+      "Title Block & Notes",
+    ],
+    imageSrc: "/images/cad/typical-first-floor-2022.png",
+    fullSizeSrc: "/images/cad/typical-first-floor-2022.png",
+    status: "Supplied",
+    scaleOrMetadata: "Scale 1:100 · Sheet 05/16 · Aug 2022",
   },
 ];

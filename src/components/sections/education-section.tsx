@@ -84,11 +84,7 @@ export function EducationSection() {
                         <span>Verify</span>
                         <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
                       </a>
-                    ) : (
-                      <span className="shrink-0 rounded border border-dashed border-border-strong px-2.5 py-1 font-mono text-[10px] text-muted">
-                        Verification URL Slot
-                      </span>
-                    )}
+                    ) : null}
                   </article>
                 </FadeInView>
               ))}

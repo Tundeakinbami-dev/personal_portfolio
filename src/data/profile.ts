@@ -137,18 +137,18 @@ export const profileData: ProfileConfig = {
   ],
   journeyTimeline: [
     {
-      period: "2018 – 2021",
+      period: "2018 – 2022",
       title: "STEM Instruction, Mentoring & Environmental Science Foundation",
       domain: "Education & Environmental Science",
       summary:
-        "Completed B.Sc. Environmental Science at NOUN (2020) while teaching, developing learning materials, and mentoring students at Dannycare Schools.",
+        "Completed B.Sc. Environmental Science and Resource Management at NOUN (2014 – 2022) while teaching Mathematics & Physics, developing learning materials, and mentoring students at Dannycare Schools (2018 – 2021).",
     },
     {
       period: "2021 – 2023",
       title: "Operational Data Analysis & Stakeholder Communication",
-      domain: "Data Analytics & Service Operations",
+      domain: "Agricultural Operations & Client Service",
       summary:
-        "Built digital operational records and production/sales analyses at Olu-mercy Farms while sharpening client communication and CRM workflows at Transquisite Consulting.",
+        "Managed farm analytics, feed conversion tracking, and digital operational records at Olu-mercy Farms while handling remote client communications and CRM workflows at Transquisite Consulting (Jun – Dec 2023).",
     },
     {
       period: "2024 – 2025",
@@ -158,11 +158,11 @@ export const profileData: ProfileConfig = {
         "Cleaned datasets, built SQL and Python dashboards, tracked KPIs, and partnered with product and operations teams at Softcom Limited.",
     },
     {
-      period: "2025 – Present",
+      period: "2026 – Present",
       title: "Full-Stack Software Engineering, Applied AI & PropTech",
       domain: "Software Architecture, AI & Technical Training",
       summary:
-        "Building applied AI, HealthTech, and PropTech software prototypes while pursuing Software Engineering Training at Learn2Earn NG (Feb 2026 – Present) and uniting software engineering with AutoCAD workflows.",
+        "Building applied AI, HealthTech, cybersecurity, and PropTech software prototypes while completing peer-to-peer Software Engineering Training at 01 Edu / Learn2Earn NG (2026 – Present) and uniting software engineering with AutoCAD drafting.",
     },
   ],
   contact: {

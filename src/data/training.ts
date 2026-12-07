@@ -18,13 +18,13 @@ export const trainingSectionMeta = {
 export const trainingEntries: TrainingEntry[] = [
   {
     id: "learn2earn-ng-training",
-    organization: "Learn2Earn NG",
+    organization: "01 Edu / Learn2Earn NG",
     programme: "Software Engineering Training",
-    period: "February 2026 – Present",
-    category: "Learning Academy · Structured Technical Development",
+    period: "2026 – Present",
+    category: "Peer-to-Peer Academy · Project-Based Training",
     description:
-      "Structured software engineering learning and practical technical development focused on strengthening software design, engineering fundamentals, and applied project implementation.",
+      "Peer-to-peer, project-based software engineering programme covering Go, algorithms, systems programming, and collaborative development.",
     integrityNote:
-      "Presented strictly as structured learning and technical training—not as employment, a job title, or an awarded academy certification.",
+      "Presented strictly as structured professional training—not as employment, a job title, or an awarded academy certification.",
   },
 ];

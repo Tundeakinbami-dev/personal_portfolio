@@ -149,27 +149,32 @@ export function CadSection() {
               >
                 <div>
                   {/* Preview Area */}
-                  <div className="bg-blueprint-fine relative aspect-[16/10] w-full border-b border-border-subtle bg-elevated/40">
+                  <div className="relative aspect-[16/10] w-full border-b border-border-subtle bg-white">
                     {item.imageSrc ? (
                       <>
-                        <Image
-                          src={item.imageSrc}
-                          alt={item.title}
-                          fill
-                          sizes="(max-width: 768px) 100vw, 33vw"
-                          className="object-cover"
-                        />
-                        {item.fullSizeSrc || item.imageSrc ? (
-                          <button
-                            type="button"
-                            onClick={() => setLightboxItem(item)}
-                            className="absolute bottom-2.5 right-2.5 inline-flex items-center gap-1 rounded bg-surface/90 px-2.5 py-1 text-[11px] font-medium text-foreground shadow-xs hover:text-accent"
-                            aria-label={`Inspect ${item.title} full size`}
-                          >
-                            <Maximize2 className="h-3 w-3" aria-hidden="true" />
-                            <span>Full Size</span>
-                          </button>
-                        ) : null}
+                        <button
+                          type="button"
+                          onClick={() => setLightboxItem(item)}
+                          className="relative block h-full w-full cursor-zoom-in p-1.5"
+                          aria-label={`Inspect ${item.title} full size`}
+                        >
+                          <Image
+                            src={item.imageSrc}
+                            alt={item.title}
+                            fill
+                            sizes="(max-width: 768px) 100vw, 33vw"
+                            className="object-contain p-1.5"
+                          />
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => setLightboxItem(item)}
+                          className="absolute bottom-2.5 right-2.5 inline-flex items-center gap-1 rounded border border-border-subtle bg-surface/95 px-2.5 py-1 text-[11px] font-medium text-foreground shadow-xs hover:text-accent"
+                          aria-label={`Inspect ${item.title} full size`}
+                        >
+                          <Maximize2 className="h-3 w-3" aria-hidden="true" />
+                          <span>Full Size</span>
+                        </button>
                       </>
                     ) : (
                       <div className="flex h-full w-full flex-col items-center justify-center p-5 text-center">
@@ -251,13 +256,13 @@ export function CadSection() {
                 <X className="h-4 w-4" aria-hidden="true" />
               </button>
             </div>
-            <div className="relative mt-4 aspect-[16/10] w-full overflow-hidden rounded-lg bg-elevated">
+            <div className="relative mt-4 aspect-[16/10] w-full overflow-hidden rounded-lg border border-border-subtle bg-white">
               <Image
                 src={lightboxItem.fullSizeSrc ?? lightboxItem.imageSrc ?? ""}
                 alt={lightboxItem.title}
                 fill
                 sizes="100vw"
-                className="object-contain"
+                className="object-contain p-2"
               />
             </div>
             <p className="mt-3 text-sm text-secondary">
